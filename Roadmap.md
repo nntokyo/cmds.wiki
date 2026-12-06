@@ -8,7 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress / next
 
-- Workspace groups in the sidebar (#525): design
+- Workspace groups in the sidebar (#525): named, collapsible groups; first on the Mac, CLI, API and MCP, the iPhone later
 - JARVIS-style assistant (#243): phase 3c part 2, Siri / Shortcuts on the iPhone
 
 ## Planned (on demand)
