@@ -13,7 +13,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Planned
 
-- Workspace groups on the iPhone (follow-up to #525)
+- Workspace groups on the iPhone (#529)
 
 ## On demand
 
