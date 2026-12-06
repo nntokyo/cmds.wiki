@@ -5,13 +5,17 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (0.51.0, merged, not yet released)
 
 - Skill catalog for agents in `cmds mcp`, Settings › Skills (#527, PR #526)
+- Workspace groups and reordering in the sidebar (#525, PR #528)
 
 ## In progress / next
 
-- Workspace groups in the sidebar (#525): named, collapsible groups; first on the Mac, CLI, API and MCP, the iPhone later
 - JARVIS-style assistant (#243): phase 3c part 2, Siri / Shortcuts on the iPhone
 
-## Planned (on demand)
+## Planned
+
+- Workspace groups on the iPhone (follow-up to #525)
+
+## On demand
 
 - Files pane: more protocols — WebDAV, S3, FTP, SMB, cloud drives (#499)
 
