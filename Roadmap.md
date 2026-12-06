@@ -1,19 +1,14 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-06.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-06 (0.51.0).
 
-## Next release (0.51.0, merged, not yet released)
+## Released recently
 
-- Skill catalog for agents in `cmds mcp`, Settings › Skills (#527, PR #526)
-- Workspace groups and reordering in the sidebar (#525, PR #528)
+- 0.51.0 (2026-12-06): skill catalog (#527), workspace groups and reordering (#525), iPhone groups (#529)
 
 ## In progress / next
 
 - JARVIS-style assistant (#243): phase 3c part 2, Siri / Shortcuts on the iPhone
-
-## Planned
-
-- Workspace groups on the iPhone (#529)
 
 ## On demand
 

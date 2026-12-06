@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.51.0](https://github.com/nntokyo/cmds/releases/tag/v0.51.0) | 2026-12-06 | Skill catalog for agents in `cmds mcp` (Settings › Skills)<br>Workspace groups in the sidebar, reordering (⌃⌥⌘↑ / ⌃⌥⌘↓, `cmds move`) (#525)<br>iPhone and iPad: workspace list by the Mac's groups (#529) |
 | [0.50.0](https://github.com/nntokyo/cmds/releases/tag/v0.50.0) | 2026-12-06 | iPhone assistant (#243): a spoken request's card is read out and the phone listens a few seconds for "yes" …<br>Password manager for browser panes (Settings › Browser › Saved Passwords…): search and sort, Add and Edit …<br>Login profile manager (Settings › Browser › Login Profiles…, also in the person menu) |
 | [0.49.0](https://github.com/nntokyo/cmds/releases/tag/v0.49.0) | 2026-12-04 | Ask the Mac's assistant from the iPhone (#243): the waveform button on the companion's workspace list takes … |
 | [0.48.0](https://github.com/nntokyo/cmds/releases/tag/v0.48.0) | 2026-12-02 | Schedules keep the Mac from idle sleep from 10 minutes before a run until it ends when cmds › Prevent Idle … |
