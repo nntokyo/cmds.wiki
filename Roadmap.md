@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-07.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-08.
 
 ## Next release (merged, not yet released)
 
@@ -8,6 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.53.0 (2026-12-08): agents' uploads through the page's file dialog, tab opener fix (#540)
 - 0.52.0 (2026-12-07): wake a sleeping Mac for scheduled runs (#498), network shares and S3 buckets in files panes (#499), iPhone Siri and Shortcuts, speech recognition only while someone speaks (#243)
 - 0.51.0 (2026-12-06): skill catalog (#527), workspace groups and reordering (#525), iPhone groups (#529)
 
