@@ -18,5 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Waiting
 
+- iPhone companion 0.52.0 (Siri and Shortcuts, groups) in App Store review (submitted 2026-12-07; 0.50.0 approved)
+
 - Passkeys (WebAuthn) in Mac browser panes (#162): waiting for Apple to grant the browser passkey entitlement (requested 2026-11-08; still Submitted on 2026-12-07)
 - Paid features: licence for the assistant (#244): on hold while cmds is an internal tool
