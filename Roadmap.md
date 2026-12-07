@@ -6,6 +6,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - iPhone: Siri and Shortcuts ask the Mac's assistant (#243, PR #532)
 - Files panes: network shares — SMB, WebDAV, AFP (#499, PR #533) — and S3-compatible buckets (#499, PR #534)
+- Schedules: wake a sleeping Mac for a run (#498, PR #535): opt-in helper the owner allows once in System Settings
 
 ## Released recently
 
@@ -13,7 +14,6 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress / next
 
-- Schedules: wake a sleeping Mac for a run (#498): privileged helper the owner approves once — in review, PR #535
 - JARVIS-style assistant (#243): P4, wake word
 
 ## Waiting
