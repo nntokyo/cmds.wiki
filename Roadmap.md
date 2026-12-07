@@ -4,18 +4,17 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- iPhone: Siri and Shortcuts ask the Mac's assistant (#243, PR #532)
-- Files panes: network shares — SMB, WebDAV, AFP (#499, PR #533) — and S3-compatible buckets (#499, PR #534)
-- Schedules: wake a sleeping Mac for a run (#498, PR #535): opt-in helper the owner allows once in System Settings
-- Assistant: speech recognition only while someone speaks (#243 P4, PR #536)
+- Nothing yet
 
 ## Released recently
 
+- 0.52.0 (2026-12-07): wake a sleeping Mac for scheduled runs (#498), network shares and S3 buckets in files panes (#499), iPhone Siri and Shortcuts, speech recognition only while someone speaks (#243)
 - 0.51.0 (2026-12-06): skill catalog (#527), workspace groups and reordering (#525), iPhone groups (#529)
 
 ## In progress / next
 
-- JARVIS-style assistant (#243): tuning with a real microphone after the next release
+- JARVIS-style assistant (#243): tuning with a real microphone on 0.52.0
+- Wake helper (#498, done): first real wake on the owner's Mac (allow it in System Settings); launchd spawn constraint after that
 
 ## Waiting
 
