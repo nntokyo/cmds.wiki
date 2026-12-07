@@ -8,13 +8,14 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.54.0 (2026-12-08): workspace groups everywhere, show a group with a click (#543); issue hooks (#544); Manage GitHub issues skill and `track_issue` MCP tool (#545)
 - 0.53.0 (2026-12-08): agents' uploads through the page's file dialog, tab opener fix (#540)
 - 0.52.0 (2026-12-07): wake a sleeping Mac for scheduled runs (#498), network shares and S3 buckets in files panes (#499), iPhone Siri and Shortcuts, speech recognition only while someone speaks (#243)
 - 0.51.0 (2026-12-06): skill catalog (#527), workspace groups and reordering (#525), iPhone groups (#529)
 
 ## In progress / next
 
-- JARVIS-style assistant (#243): tuning with a real microphone on 0.52.0
+- JARVIS-style assistant (#243): quiet during calls (P2) next; tuning with a real microphone
 - Wake helper (#498, done): first real wake on the owner's Mac (allow it in System Settings); launchd spawn constraint after that
 
 ## Waiting

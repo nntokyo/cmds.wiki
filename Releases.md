@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.54.0](https://github.com/nntokyo/cmds/releases/tag/v0.54.0) | 2026-12-08 | Workspace groups in the menu bar, palette, schedules, assistant, MCP and login profiles; show a group with a click (#543); Manage GitHub issues skill and `track_issue` (#545) |
 | [0.53.0](https://github.com/nntokyo/cmds/releases/tag/v0.53.0) | 2026-12-08 | Agents' uploads through the page's own file dialog; `cmds browser open` tabs record their opener (#540) |
 | [0.52.0](https://github.com/nntokyo/cmds/releases/tag/v0.52.0) | 2026-12-07 | Wake a sleeping Mac for scheduled runs (#498)<br>Files panes: network shares (SMB, WebDAV, AFP) and S3-compatible buckets (#499)<br>iPhone and iPad: Siri and Shortcuts (#243)<br>Assistant: speech recognition only while someone speaks (#243) |
 | [0.51.0](https://github.com/nntokyo/cmds/releases/tag/v0.51.0) | 2026-12-06 | Skill catalog for agents in `cmds mcp` (Settings › Skills)<br>Workspace groups in the sidebar, reordering (⌃⌥⌘↑ / ⌃⌥⌘↓, `cmds move`) (#525)<br>iPhone and iPad: workspace list by the Mac's groups (#529) |
