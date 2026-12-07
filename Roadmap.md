@@ -13,7 +13,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress / next
 
-- Schedules: wake a sleeping Mac for a run (#498): privileged helper the owner approves once
+- Schedules: wake a sleeping Mac for a run (#498): privileged helper the owner approves once — in review, PR #535
 - JARVIS-style assistant (#243): P4, wake word
 
 ## Waiting
