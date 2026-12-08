@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-08.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-09.
 
 ## Next release (merged, not yet released)
 
@@ -8,6 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.56.0 (2026-12-09): MCP tools for agents, assistant read-out, schedule proposals, workspaces and groups (#551); JSON-LD check per Google's docs (#552)
 - 0.55.0 (2026-12-08): assistant quiet times, silent during video calls and set hours (#243)
 - 0.54.0 (2026-12-08): workspace groups everywhere, show a group with a click (#543); issue hooks (#544); Manage GitHub issues skill and `track_issue` MCP tool (#545)
 - 0.53.0 (2026-12-08): agents' uploads through the page's file dialog, tab opener fix (#540)

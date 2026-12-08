@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.56.0](https://github.com/nntokyo/cmds/releases/tag/v0.56.0) | 2026-12-09 | MCP tools: `list_agents`, `notify_user` (read out by the assistant), schedule proposals and run requests, workspaces and groups (#551)<br>SEO check validates JSON-LD per Google Search's documentation (#552) |
 | [0.55.0](https://github.com/nntokyo/cmds/releases/tag/v0.55.0) | 2026-12-08 | Assistant quiet times: silent while a camera is on and in set hours, text only (#243) |
 | [0.54.0](https://github.com/nntokyo/cmds/releases/tag/v0.54.0) | 2026-12-08 | Workspace groups in the menu bar, palette, schedules, assistant, MCP and login profiles; show a group with a click (#543); Manage GitHub issues skill and `track_issue` (#545) |
 | [0.53.0](https://github.com/nntokyo/cmds/releases/tag/v0.53.0) | 2026-12-08 | Agents' uploads through the page's own file dialog; `cmds browser open` tabs record their opener (#540) |
