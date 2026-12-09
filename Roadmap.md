@@ -1,13 +1,14 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-09.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-10.
 
 ## Next release (merged, not yet released)
 
-- Passkey guard for browser panes (#162): requests refused while an agent works on the pane, when the pane is not in front, or without the user's own click; `passkeys.log` (PR #556)
+- Nothing yet
 
 ## Released recently
 
+- 0.57.0 (2026-12-10): passkey guard for browser panes, ready before Apple grants the passkey entitlement (#162)
 - 0.56.0 (2026-12-09): MCP tools for agents, assistant read-out, schedule proposals, workspaces and groups (#551); JSON-LD check per Google's docs (#552)
 - 0.55.0 (2026-12-08): assistant quiet times, silent during video calls and set hours (#243)
 - 0.54.0 (2026-12-08): workspace groups everywhere, show a group with a click (#543); issue hooks (#544); Manage GitHub issues skill and `track_issue` MCP tool (#545)
