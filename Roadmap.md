@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Passkey guard for browser panes (#162): requests refused while an agent works on the pane, when the pane is not in front, or without the user's own click; `passkeys.log` (PR #556)
 
 ## Released recently
 
