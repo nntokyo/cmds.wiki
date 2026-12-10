@@ -7,6 +7,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - Preview pane videos pause when the pane is hidden (#568, PR #569)
 - Video editing bar: trim every clip (#570, PR #571)
 - Video contact sheets for agents (video_frames) and text always rendered (#572, PR #573)
+- Video tools name the file macOS cannot read (#574, PR #575)
 
 ## Under consideration
 
