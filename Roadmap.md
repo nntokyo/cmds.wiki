@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Video editing: preview pane editing bar, MCP `video_*` tools, `cmds video`, socket API `video.*` (#562, PR #563)
 
 ## Under consideration
 
