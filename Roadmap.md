@@ -12,6 +12,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.59.1 (2026-12-11): video editing fixes, HDR with text and quitting during an export (#565)
 - 0.59.0 (2026-12-11): video editing in preview panes, for agents (MCP) and the CLI (#562)
 
 - 0.58.0 (2026-12-10): design skills, basic and detailed design documents (#558)
@@ -25,7 +26,6 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress / next
 
-- Video editing follow-ups: HDR sources with text, quitting during a render (#565)
 
 - JARVIS-style assistant (#243): tuning with a real microphone and a real video call
 - Wake helper (#498, done): first real wake on the owner's Mac (allow it in System Settings); launchd spawn constraint after that

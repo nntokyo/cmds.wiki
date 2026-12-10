@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.59.1](https://github.com/nntokyo/cmds/releases/tag/v0.59.1) | 2026-12-11 | Video editing fixes (#565): HDR (iPhone) videos with text or subtitles no longer export blank; quitting during an export asks first and leaves no temporary files |
 | [0.59.0](https://github.com/nntokyo/cmds/releases/tag/v0.59.0) | 2026-12-11 | Video editing (#562): editing bar in preview panes (trim, join, text, SRT subtitles, 16:9/9:16/1:1/4:5, MP4/HEVC/MOV/GIF, volume, silence removal, music), MCP `video_*` tools and the Edit videos skill, `cmds video`, socket API `video.*` |
 | [0.58.0](https://github.com/nntokyo/cmds/releases/tag/v0.58.0) | 2026-12-10 | Design skills: Basic design and Detailed design in the skill catalog, documents traced to requirements, from requirements or existing code (#558) |
 | [0.57.0](https://github.com/nntokyo/cmds/releases/tag/v0.57.0) | 2026-12-10 | Passkey guard for browser panes: refused while an agent works on the pane, when the pane is not in front, or without your own click or key press; `passkeys.log` (#162) |
