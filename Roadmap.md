@@ -12,6 +12,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - Video frames at given times (--at / times) to check subtitle timing (#579, PR #580)
 - Video renders say when texts or subtitle cues fall after the end (#581, PR #582)
 - Video info and video frames read GIFs (#583, PR #584)
+- Video editing: GIFs as clips (#586, PR #587)
 
 ## Under consideration
 
