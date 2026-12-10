@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Design skills in the skill catalog: basic design and detailed design documents, traced to requirements, forward or from existing code (#558, PR #559)
 
 ## Released recently
 
