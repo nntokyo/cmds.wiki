@@ -12,6 +12,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.59.0 (2026-12-11): video editing in preview panes, for agents (MCP) and the CLI (#562)
+
 - 0.58.0 (2026-12-10): design skills, basic and detailed design documents (#558)
 - 0.57.0 (2026-12-10): passkey guard for browser panes, ready before Apple grants the passkey entitlement (#162)
 - 0.56.0 (2026-12-09): MCP tools for agents, assistant read-out, schedule proposals, workspaces and groups (#551); JSON-LD check per Google's docs (#552)
