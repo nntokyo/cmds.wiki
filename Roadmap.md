@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Preview pane videos pause when the pane is hidden (#568, PR #569)
+- Video editing bar: trim every clip (#570, PR #571)
 
 ## Under consideration
 
