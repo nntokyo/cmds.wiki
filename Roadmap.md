@@ -8,6 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - Video editing bar: trim every clip (#570, PR #571)
 - Video contact sheets for agents (video_frames) and text always rendered (#572, PR #573)
 - Video tools name the file macOS cannot read (#574, PR #575)
+- Video subtitles: WebVTT (.vtt) as well as SubRip (#576, PR #577)
 
 ## Under consideration
 
