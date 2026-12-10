@@ -8,7 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Under consideration
 
-- Windows version: Rust rewrite, shared core or a separate Windows app; waiting for the owner's decision (#560)
+- Windows version in Rust; cmds moves to the Rust version later (decided 2026-12-10, design next, #560)
 
 ## Released recently
 
