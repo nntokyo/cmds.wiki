@@ -1,10 +1,10 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-10.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-11.
 
 ## Next release (merged, not yet released)
 
-- Video editing: preview pane editing bar, MCP `video_*` tools, `cmds video`, socket API `video.*` (#562, PR #563)
+- Nothing yet
 
 ## Under consideration
 
@@ -22,6 +22,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.51.0 (2026-12-06): skill catalog (#527), workspace groups and reordering (#525), iPhone groups (#529)
 
 ## In progress / next
+
+- Video editing follow-ups: HDR sources with text, quitting during a render (#565)
 
 - JARVIS-style assistant (#243): tuning with a real microphone and a real video call
 - Wake helper (#498, done): first real wake on the owner's Mac (allow it in System Settings); launchd spawn constraint after that
