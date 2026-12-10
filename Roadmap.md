@@ -4,10 +4,15 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Design skills in the skill catalog: basic design and detailed design documents, traced to requirements, forward or from existing code (#558, PR #559)
+- Nothing yet
+
+## Under consideration
+
+- Windows version: Rust rewrite, shared core or a separate Windows app; waiting for the owner's decision (#560)
 
 ## Released recently
 
+- 0.58.0 (2026-12-10): design skills, basic and detailed design documents (#558)
 - 0.57.0 (2026-12-10): passkey guard for browser panes, ready before Apple grants the passkey entitlement (#162)
 - 0.56.0 (2026-12-09): MCP tools for agents, assistant read-out, schedule proposals, workspaces and groups (#551); JSON-LD check per Google's docs (#552)
 - 0.55.0 (2026-12-08): assistant quiet times, silent during video calls and set hours (#243)
