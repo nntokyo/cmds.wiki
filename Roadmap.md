@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Settings › Assistant: Reports and iPhone sections (#617)
 
 ## Under consideration
 
