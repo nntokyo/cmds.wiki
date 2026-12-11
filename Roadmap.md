@@ -4,9 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Assistant says when cmds moved a session to another account (#623)
-- Fix: Cancel on a browser download notice stops the download (#625)
-- Fix: an empty Custom User Agent goes back to WebKit's own (#627)
+- Nothing yet
 
 ## Under consideration
 
@@ -16,6 +14,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.66.0 (2026-12-12): assistant says when cmds moved a session to another account (#623); fixes: download Cancel (#625), empty Custom User Agent (#627)
 - 0.65.0 (2026-12-12): usage-limit announcement covers Codex (#620), assistant Settings sections (#617)
 - 0.64.0 (2026-12-12): assistant announces agents done and usage limits, morning/evening summaries, all opt-in; completes #243 phase 2 (#610, #612, #614)
 - 0.63.0 (2026-12-12): assistant dictation ⌃⌥⌘D (#607), announce any waiting agent (#605), Settings stays on screen (#603)
