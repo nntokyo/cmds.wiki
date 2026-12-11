@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Settings › Assistant: Reports and iPhone sections (#617)
+- Usage-limit announcement covers Codex (#620)
 
 ## Under consideration
 
