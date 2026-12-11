@@ -4,15 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Preview pane videos pause when the pane is hidden (#568, PR #569)
-- Video editing bar: trim every clip (#570, PR #571)
-- Video contact sheets for agents (video_frames) and text always rendered (#572, PR #573)
-- Video tools name the file macOS cannot read (#574, PR #575)
-- Video subtitles: WebVTT (.vtt) as well as SubRip (#576, PR #577)
-- Video frames at given times (--at / times) to check subtitle timing (#579, PR #580)
-- Video renders say when texts or subtitle cues fall after the end (#581, PR #582)
-- Video info and video frames read GIFs (#583, PR #584)
-- Video editing: GIFs as clips (#586, PR #587)
+- Nothing yet
 
 ## Under consideration
 
@@ -20,6 +12,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.60.0 (2026-12-11): video editing, agents see a video, WebVTT, GIF clips, trim every clip and fixes (#568, #570, #572, #574, #576, #579, #581, #583, #586)
 - 0.59.1 (2026-12-11): video editing fixes, HDR with text and quitting during an export (#565)
 - 0.59.0 (2026-12-11): video editing in preview panes, for agents (MCP) and the CLI (#562)
 
