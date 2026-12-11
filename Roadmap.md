@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-11.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-12.
 
 ## Next release (merged, not yet released)
 
@@ -14,6 +14,10 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.64.0 (2026-12-12): assistant announces agents done and usage limits, morning/evening summaries, all opt-in; completes #243 phase 2 (#610, #612, #614)
+- 0.63.0 (2026-12-12): assistant dictation ⌃⌥⌘D (#607), announce any waiting agent (#605), Settings stays on screen (#603)
+- 0.62.1 (2026-12-11): Settings window edges really resize (#600)
+- 0.62.0 (2026-12-11): resizable Settings window (#597), cmds doctor notes agy panes not reporting (#595)
 - 0.61.0 (2026-12-11): Antigravity (agy) sessions resumed after restarts (#590)
 - 0.60.0 (2026-12-11): video editing, agents see a video, WebVTT, GIF clips, trim every clip and fixes (#568, #570, #572, #574, #576, #579, #581, #583, #586)
 - 0.59.1 (2026-12-11): video editing fixes, HDR with text and quitting during an export (#565)
@@ -31,7 +35,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## In progress / next
 
 
-- JARVIS-style assistant (#243): tuning with a real microphone and a real video call
+- JARVIS-style assistant (#243): phase 2 done in 0.64.0; tuning with a real microphone and a real video call, dictation with a real hotkey
 - Wake helper (#498, done): first real wake on the owner's Mac (allow it in System Settings); launchd spawn constraint after that
 
 ## Waiting
