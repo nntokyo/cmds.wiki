@@ -4,8 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- cmds doctor notes agy panes that do not report to cmds (#595, PR #596)
-- Settings window can be resized (#597, in review)
+- Nothing yet
 
 ## Under consideration
 
