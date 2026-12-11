@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.63.0](https://github.com/nntokyo/cmds/releases/tag/v0.63.0) | 2026-12-12 | Assistant dictation ⌃⌥⌘D (#607); announce any agent that starts waiting, opt-in (#605); Settings stays on screen (#603) |
 | [0.62.1](https://github.com/nntokyo/cmds/releases/tag/v0.62.1) | 2026-12-11 | Settings window edges really resize now; in 0.62.0 they did not respond (#600) |
 | [0.62.0](https://github.com/nntokyo/cmds/releases/tag/v0.62.0) | 2026-12-11 | Settings window can be resized (#597); cmds doctor notes agy panes that do not report to cmds (#595) |
 | [0.61.0](https://github.com/nntokyo/cmds/releases/tag/v0.61.0) | 2026-12-11 | Antigravity (agy) sessions are resumed after cmds restarts (#590) |
