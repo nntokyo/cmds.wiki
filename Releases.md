@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.65.0](https://github.com/nntokyo/cmds/releases/tag/v0.65.0) | 2026-12-12 | Usage-limit announcement covers Codex (#620); Settings › Assistant Reports and iPhone sections (#617) |
 | [0.64.0](https://github.com/nntokyo/cmds/releases/tag/v0.64.0) | 2026-12-12 | Assistant announces agents done (#610) and usage limits (#612); morning/evening summaries (#614); all opt-in |
 | [0.63.0](https://github.com/nntokyo/cmds/releases/tag/v0.63.0) | 2026-12-12 | Assistant dictation ⌃⌥⌘D (#607); announce any agent that starts waiting, opt-in (#605); Settings stays on screen (#603) |
 | [0.62.1](https://github.com/nntokyo/cmds/releases/tag/v0.62.1) | 2026-12-11 | Settings window edges really resize now; in 0.62.0 they did not respond (#600) |
