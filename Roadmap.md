@@ -8,11 +8,13 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Under consideration
 
+- Agent panes: switch between the CLI and a chat view, Claude Code / Codex / agy (#593): basic design drafted, awaiting review
 - VS Code support (#592): after the Windows version; scope (extension with the agents view, cmds MCP tools, session resume) to be designed then
 - Windows version in Rust; cmds moves to the Rust version later (#560). First version: terminal and agents, a coordinator view and job distribution across PCs, browser and previews. Not urgent (decided 2026-12-11): Mac work first, design in spare time
 
 ## Released recently
 
+- 0.61.0 (2026-12-11): Antigravity (agy) sessions resumed after restarts (#590)
 - 0.60.0 (2026-12-11): video editing, agents see a video, WebVTT, GIF clips, trim every clip and fixes (#568, #570, #572, #574, #576, #579, #581, #583, #586)
 - 0.59.1 (2026-12-11): video editing fixes, HDR with text and quitting during an export (#565)
 - 0.59.0 (2026-12-11): video editing in preview panes, for agents (MCP) and the CLI (#562)
