@@ -6,6 +6,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Assistant can tell you when any agent is done, opt-in (#610)
 - Assistant can tell you when an agent hits its usage limit, opt-in (#612)
+- Assistant morning and evening summaries, opt-in (#614)
 
 ## Under consideration
 
