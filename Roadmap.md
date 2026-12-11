@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Assistant can tell you when any agent is done, opt-in (#610)
 
 ## Under consideration
 
