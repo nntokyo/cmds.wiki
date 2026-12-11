@@ -6,6 +6,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Settings stays on the screen when it grows for a taller tab (#603)
 - Assistant: optional announcement when any agent starts waiting for you (#605)
+- Assistant dictation: hold ⌃⌥⌘D, typed into the focused pane without Return (#607)
 
 ## Under consideration
 
