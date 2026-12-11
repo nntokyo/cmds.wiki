@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Settings stays on the screen when it grows for a taller tab (#603)
 
 ## Under consideration
 
