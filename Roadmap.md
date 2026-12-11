@@ -6,6 +6,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Assistant says when cmds moved a session to another account (#623)
 - Fix: Cancel on a browser download notice stops the download (#625)
+- Fix: an empty Custom User Agent goes back to WebKit's own (#627)
 
 ## Under consideration
 
