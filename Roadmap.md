@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Assistant says when cmds moved a session to another account (#623)
+- Fix: Cancel on a browser download notice stops the download (#625)
 
 ## Under consideration
 
