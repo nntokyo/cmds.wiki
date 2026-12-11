@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Settings stays on the screen when it grows for a taller tab (#603)
+- Assistant: optional announcement when any agent starts waiting for you (#605)
 
 ## Under consideration
 
