@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.67.0](https://github.com/nntokyo/cmds/releases/tag/v0.67.0) | 2026-12-12 | Assistant volume setting (#631); sample sentence after a voice, rate or volume change (#634) |
 | [0.66.0](https://github.com/nntokyo/cmds/releases/tag/v0.66.0) | 2026-12-12 | Assistant says when cmds moved a session to another account (#623); fixes: download Cancel stops the download (#625), empty Custom User Agent goes back to WebKit's own (#627) |
 | [0.65.0](https://github.com/nntokyo/cmds/releases/tag/v0.65.0) | 2026-12-12 | Usage-limit announcement covers Codex (#620); Settings › Assistant Reports and iPhone sections (#617) |
 | [0.64.0](https://github.com/nntokyo/cmds/releases/tag/v0.64.0) | 2026-12-12 | Assistant announces agents done (#610) and usage limits (#612); morning/evening summaries (#614); all opt-in |
