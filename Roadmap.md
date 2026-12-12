@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Fix: Japanese Settings labels all end in the full-width colon (#641)
+- Change: menu bar spinner redraws about a third less often, same speed (#644)
 
 ## Under consideration
 
