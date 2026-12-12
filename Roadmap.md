@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Fix: menu bar spinner stops while nobody can see it (displays asleep, locked, screen saver, other user) (#638)
+- Nothing yet
 
 ## Under consideration
 
@@ -14,6 +14,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.68.0 (2026-12-12): menu bar spinner stops while nobody can see it (#638)
 - 0.67.0 (2026-12-12): assistant volume setting (#631), sample sentence after a voice/rate/volume change (#634)
 - 0.66.0 (2026-12-12): assistant says when cmds moved a session to another account (#623); fixes: download Cancel (#625), empty Custom User Agent (#627)
 - 0.65.0 (2026-12-12): usage-limit announcement covers Codex (#620), assistant Settings sections (#617)
