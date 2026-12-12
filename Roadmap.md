@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Fix: Japanese Settings labels all end in the full-width colon (#641)
 
 ## Under consideration
 
