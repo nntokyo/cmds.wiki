@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Assistant volume setting (#631)
+- Assistant says a sample sentence after a voice, rate or volume change in Settings (#634)
 
 ## Under consideration
 
