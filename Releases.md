@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.69.0](https://github.com/nntokyo/cmds/releases/tag/v0.69.0) | 2026-12-12 | Menu bar spinner turns in 8 frames instead of 12 at the same speed (#644); Japanese Settings labels end in the full-width colon (#641) |
 | [0.68.0](https://github.com/nntokyo/cmds/releases/tag/v0.68.0) | 2026-12-12 | Menu bar spinner stops while the displays sleep, the screen is locked, the screen saver runs or another user is in front (#638) |
 | [0.67.0](https://github.com/nntokyo/cmds/releases/tag/v0.67.0) | 2026-12-12 | Assistant volume setting (#631); sample sentence after a voice, rate or volume change (#634) |
 | [0.66.0](https://github.com/nntokyo/cmds/releases/tag/v0.66.0) | 2026-12-12 | Assistant says when cmds moved a session to another account (#623); fixes: download Cancel stops the download (#625), empty Custom User Agent goes back to WebKit's own (#627) |
