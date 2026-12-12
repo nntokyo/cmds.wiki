@@ -4,7 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Fix: menu bar spinner stops while nobody can see it (displays asleep, locked, screen saver, other user) (#638)
 
 ## Under consideration
 
