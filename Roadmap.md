@@ -8,7 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Under consideration
 
-- Agent panes: switch between the CLI and a chat view (#593): Claude Code shipped in 0.70.0; Codex built but off until checked with the real Codex; Antigravity and attachments next
+- Agent panes: switch between the CLI and a chat view (#593): Claude Code (0.70.0), Antigravity and attachments (0.71.0) shipped; Codex built but off until checked with the real Codex; agy's own questions as buttons next
 - VS Code support (#592): after the Windows version; scope (extension with the agents view, cmds MCP tools, session resume) to be designed then
 - Windows version in Rust; cmds moves to the Rust version later (#560). First version: terminal and agents, a coordinator view and job distribution across PCs, browser and previews. Not urgent (decided 2026-12-11): Mac work first, design in spare time
 
