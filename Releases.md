@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.73.0](https://github.com/nntokyo/cmds/releases/tag/v0.73.0) | 2026-12-14 | Chat view: code blocks and headings (#672), tables (#674), colours after combining marks (#667) |
 | [0.72.0](https://github.com/nntokyo/cmds/releases/tag/v0.72.0) | 2026-12-14 | Chat view: tool output in its terminal colours (#667); from-session converts 7,37-style minutes; input-box reason; admin dialogs not hangs |
 | [0.71.1](https://github.com/nntokyo/cmds/releases/tag/v0.71.1) | 2026-12-14 | Fix: schedules and the chat view type into a named Claude Code session again (#659) |
 | [0.71.0](https://github.com/nntokyo/cmds/releases/tag/v0.71.0) | 2026-12-13 | Chat view for Antigravity (agy) panes; files and images attached in the chat view (#593) |

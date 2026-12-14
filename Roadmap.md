@@ -4,9 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Chat view: code blocks and headings in agent replies (#672)
-- Chat view: tables in agent replies (#674)
-- Chat view: colours stay in place after a combining mark (#667 follow-up, PR #671)
+- Nothing yet
 
 ## Under consideration
 
@@ -16,6 +14,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.73.0 (2026-12-14): chat view code blocks and headings (#672), tables (#674), colours after combining marks stay in place (#667)
 - 0.72.0 (2026-12-14): chat view tool output in its terminal colours (#667), from-session converts evenly listed minutes (#666), input-box failure reason (#663), admin password dialogs not recorded as hangs (#664)
 - 0.71.1 (2026-12-14): schedules and the chat view type into a named Claude Code session again (#659)
 - 0.71.0 (2026-12-13): chat view for Antigravity (agy) panes, files and images attached in the chat view (#593)
