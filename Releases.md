@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.75.0](https://github.com/nntokyo/cmds/releases/tag/v0.75.0) | 2026-12-15 | Chat view: Esc stops (#692), message history (#693), position kept (#695), slash commands (#694), copy buttons (#696), jump to newest (#698), coloured diffs (#697), images (#699), thinking (#700), times (#701), Markdown export (#702) |
 | [0.74.0](https://github.com/nntokyo/cmds/releases/tag/v0.74.0) | 2026-12-15 | Chat view: lists (#677), quotes (#679), find ⌘F (#686), text size ⌘+/⌘− (#687), Show All (#685); wide tables as records, colours in reply code, nested code, Markdown copy (#681–#684) |
 | [0.73.0](https://github.com/nntokyo/cmds/releases/tag/v0.73.0) | 2026-12-14 | Chat view: code blocks and headings (#672), tables (#674), colours after combining marks (#667) |
 | [0.72.0](https://github.com/nntokyo/cmds/releases/tag/v0.72.0) | 2026-12-14 | Chat view: tool output in its terminal colours (#667); from-session converts 7,37-style minutes; input-box reason; admin dialogs not hangs |

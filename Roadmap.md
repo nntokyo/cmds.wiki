@@ -18,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.75.0 (2026-12-15): chat view Esc stops the agent (#692), Up/Down message history (#693), reading position kept across Show CLI (#695), slash command completion (#694), copy buttons (#696), jump to newest (#698), Edit/Write as coloured diffs (#697), pasted images (#699), thinking (#700), message times (#701), Markdown export (#702)
 - 0.74.0 (2026-12-15): chat view lists (#677) and quotes (#679), find with ⌘F (#686), text size with ⌘+/⌘−/⌘0 (#687), Show All for long tool output (#685), too-wide tables as records (#681), colours in reply code blocks (#682), code under list items and quotes (#683), copy as Markdown (#684)
 - 0.73.0 (2026-12-14): chat view code blocks and headings (#672), tables (#674), colours after combining marks stay in place (#667)
 - 0.72.0 (2026-12-14): chat view tool output in its terminal colours (#667), from-session converts evenly listed minutes (#666), input-box failure reason (#663), admin password dialogs not recorded as hangs (#664)
