@@ -1,10 +1,12 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-12.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-14.
 
 ## Next release (merged, not yet released)
 
-- Nothing yet
+- Schedules: a run that gave up because the agent's input box was not on its screen says so, instead of "the agent stayed busy" (#663)
+- Hang records: cmds' own administrator password dialog waiting for an answer is not recorded as a hang (#664)
+- Two Swift 6 concurrency warnings fixed (#662)
 
 ## Under consideration
 
@@ -14,6 +16,9 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.71.1 (2026-12-14): schedules and the chat view type into a named Claude Code session again (#659)
+- 0.71.0 (2026-12-13): chat view for Antigravity (agy) panes, files and images attached in the chat view (#593)
+- 0.70.0 (2026-12-13): View › Show as Chat for Claude Code panes (#593)
 - 0.69.0 (2026-12-12): menu bar spinner redraws a third less often (#644), full-width colons in Japanese Settings (#641)
 - 0.68.0 (2026-12-12): menu bar spinner stops while nobody can see it (#638)
 - 0.67.0 (2026-12-12): assistant volume setting (#631), sample sentence after a voice/rate/volume change (#634)
