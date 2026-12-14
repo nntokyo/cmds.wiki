@@ -1,11 +1,14 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-14.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-15.
 
 ## Next release (merged, not yet released)
 
-- Chat view: lists in agent replies (#677)
-- Chat view: block quotes in agent replies (#679)
+- (nothing yet)
+
+## In progress
+
+- Parallel and serial work in cmds (#689): measure the main-thread and periodic work with many agent panes, pick the most effective change, check it before and after in an isolated instance
 
 ## Under consideration
 
@@ -15,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.74.0 (2026-12-15): chat view lists (#677) and quotes (#679), find with ⌘F (#686), text size with ⌘+/⌘−/⌘0 (#687), Show All for long tool output (#685), too-wide tables as records (#681), colours in reply code blocks (#682), code under list items and quotes (#683), copy as Markdown (#684)
 - 0.73.0 (2026-12-14): chat view code blocks and headings (#672), tables (#674), colours after combining marks stay in place (#667)
 - 0.72.0 (2026-12-14): chat view tool output in its terminal colours (#667), from-session converts evenly listed minutes (#666), input-box failure reason (#663), admin password dialogs not recorded as hangs (#664)
 - 0.71.1 (2026-12-14): schedules and the chat view type into a named Claude Code session again (#659)
