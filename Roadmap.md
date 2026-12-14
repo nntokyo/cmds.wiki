@@ -18,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.77.0 (2026-12-15): schedules whose pane is gone are shown and notified once, `cmds schedule edit ID --pane P` retargets (#717); input box under a long session name (#719)
 - 0.76.0 (2026-12-15): chat view / list with plugin commands and full-width ／ (#712); dSYMs kept per release and scripts/symbolicate-hang.py (#714)
 - 0.75.1 (2026-12-15): main-thread work measured with 10–30 agent panes (#689); the usage-limit scan, its largest part, cut from 14 to 2.5 ms/s at 30 panes; scripts/perf repeats the measurement
 - 0.75.0 (2026-12-15): chat view Esc stops the agent (#692), Up/Down message history (#693), reading position kept across Show CLI (#695), slash command completion (#694), copy buttons (#696), jump to newest (#698), Edit/Write as coloured diffs (#697), pasted images (#699), thinking (#700), message times (#701), Markdown export (#702)

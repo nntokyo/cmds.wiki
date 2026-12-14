@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.77.0](https://github.com/nntokyo/cmds/releases/tag/v0.77.0) | 2026-12-15 | Schedules whose pane is gone: shown, notified once, retarget with `edit --pane` (#717); Claude Code input box found under a long session name (#719) |
 | [0.76.0](https://github.com/nntokyo/cmds/releases/tag/v0.76.0) | 2026-12-15 | Chat view / list: plugin commands and full-width ／ (#712); release dSYMs kept, hang reports symbolicated (#714) |
 | [0.75.1](https://github.com/nntokyo/cmds/releases/tag/v0.75.1) | 2026-12-15 | Lighter with many Claude Code panes: usage-limit scan 14 → 2.5 ms/s at 30 panes (#689) |
 | [0.75.0](https://github.com/nntokyo/cmds/releases/tag/v0.75.0) | 2026-12-15 | Chat view: Esc stops (#692), message history (#693), position kept (#695), slash commands (#694), copy buttons (#696), jump to newest (#698), coloured diffs (#697), images (#699), thinking (#700), times (#701), Markdown export (#702) |
