@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Chat view: lists in agent replies (#677)
+- Chat view: block quotes in agent replies (#679)
 
 ## Under consideration
 
