@@ -8,7 +8,6 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
-- Merged for 0.76.0: chat view / list with plugin commands and full-width ／ (#712)
 
 
 ## Under consideration
@@ -19,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.76.0 (2026-12-15): chat view / list with plugin commands and full-width ／ (#712); dSYMs kept per release and scripts/symbolicate-hang.py (#714)
 - 0.75.1 (2026-12-15): main-thread work measured with 10–30 agent panes (#689); the usage-limit scan, its largest part, cut from 14 to 2.5 ms/s at 30 panes; scripts/perf repeats the measurement
 - 0.75.0 (2026-12-15): chat view Esc stops the agent (#692), Up/Down message history (#693), reading position kept across Show CLI (#695), slash command completion (#694), copy buttons (#696), jump to newest (#698), Edit/Write as coloured diffs (#697), pasted images (#699), thinking (#700), message times (#701), Markdown export (#702)
 - 0.74.0 (2026-12-15): chat view lists (#677) and quotes (#679), find with ⌘F (#686), text size with ⌘+/⌘−/⌘0 (#687), Show All for long tool output (#685), too-wide tables as records (#681), colours in reply code blocks (#682), code under list items and quotes (#683), copy as Markdown (#684)
