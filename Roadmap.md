@@ -5,6 +5,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Chat view: code blocks and headings in agent replies (#672)
+- Chat view: tables in agent replies (#674)
 - Chat view: colours stay in place after a combining mark (#667 follow-up, PR #671)
 
 ## Under consideration
