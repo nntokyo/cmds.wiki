@@ -4,9 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Schedules: a run that gave up because the agent's input box was not on its screen says so, instead of "the agent stayed busy" (#663)
-- Hang records: cmds' own administrator password dialog waiting for an answer is not recorded as a hang (#664)
-- Two Swift 6 concurrency warnings fixed (#662)
+- Nothing yet
 
 ## Under consideration
 
@@ -16,6 +14,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.72.0 (2026-12-14): chat view tool output in its terminal colours (#667), from-session converts evenly listed minutes (#666), input-box failure reason (#663), admin password dialogs not recorded as hangs (#664)
 - 0.71.1 (2026-12-14): schedules and the chat view type into a named Claude Code session again (#659)
 - 0.71.0 (2026-12-13): chat view for Antigravity (agy) panes, files and images attached in the chat view (#593)
 - 0.70.0 (2026-12-13): View › Show as Chat for Claude Code panes (#593)
