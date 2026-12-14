@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.81.0](https://github.com/nntokyo/cmds/releases/tag/v0.81.0) | 2026-12-15 | Browser panes for agents: navigate waits for the page, scripts cut off by a navigation say so (#743); snapshots of a busy page get through (#745) |
 | [0.80.0](https://github.com/nntokyo/cmds/releases/tag/v0.80.0) | 2026-12-15 | A prompt for a busy agent is kept for its pane (#738); the limit of 50 counts schedules that are on (#740); several panes matching a workspace title are reported (#736) |
 | [0.79.0](https://github.com/nntokyo/cmds/releases/tag/v0.79.0) | 2026-12-15 | Pane tags: `cmds tag`, any `--pane` takes a tag that survives restarts (#733); a newer continue run replaces an earlier one (#731) |
 | [0.78.0](https://github.com/nntokyo/cmds/releases/tag/v0.78.0) | 2026-12-15 | Schedules: busy agent hands over to the next run (#728), no 12 h hold on a missing input box (#726); account switch keeps unshared conversations (#724), no continue for unused sessions (#722) |

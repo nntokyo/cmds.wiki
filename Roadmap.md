@@ -18,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.81.0 (2026-12-15): browser navigate waits for the page (#743), large snapshots reach agents (#745)
 - 0.80.0 (2026-12-15): busy-agent prompts kept for their pane (#738), schedule limit counts only those on (#740), ambiguous workspace-title targets reported (#736)
 - 0.79.0 (2026-12-15): pane tags that survive restarts, `cmds tag` (#733); continue runs supersede (#731)
 - 0.78.0 (2026-12-15): schedules hand over when the agent stays busy (#728), 30 min not 12 h on a missing input box (#726); account switch: unshared conversations kept (#724), no continue for never-used sessions (#722)
