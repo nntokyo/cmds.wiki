@@ -8,6 +8,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
+- Merged for 0.76.0: chat view / list with plugin commands and full-width ／ (#712)
+
 
 ## Under consideration
 
