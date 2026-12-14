@@ -18,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.78.0 (2026-12-15): schedules hand over when the agent stays busy (#728), 30 min not 12 h on a missing input box (#726); account switch: unshared conversations kept (#724), no continue for never-used sessions (#722)
 - 0.77.0 (2026-12-15): schedules whose pane is gone are shown and notified once, `cmds schedule edit ID --pane P` retargets (#717); input box under a long session name (#719)
 - 0.76.0 (2026-12-15): chat view / list with plugin commands and full-width ／ (#712); dSYMs kept per release and scripts/symbolicate-hang.py (#714)
 - 0.75.1 (2026-12-15): main-thread work measured with 10–30 agent panes (#689); the usage-limit scan, its largest part, cut from 14 to 2.5 ms/s at 30 panes; scripts/perf repeats the measurement
