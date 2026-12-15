@@ -26,6 +26,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.90.0 (2026-12-16): sessions resume under their owner's account after a restart; expired sign-in fails a run (#790)
 - 0.91.0 (2026-12-16): owner-account move limited to sign-in owner records (#794)
 - 0.92.0 (2026-12-16): failed sign-ins shown on accounts and skipped by automatic switches (#797)
+- 0.93.0 (2026-12-16): person-only schedule failures notified once, again every 12 hours (#801)
 - 0.84.0 (2026-12-15): multi-line agent instructions in one piece (#762), terminal_send enter only (#760)
 - 0.83.0 (2026-12-15): end date in the editor (#753), rendering during long agent calls (#755), closed-pane hints (#757)
 - 0.82.0 (2026-12-15): schedule end dates (#750), clearer agent tool errors (#748)

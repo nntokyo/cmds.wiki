@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.93.0](https://github.com/nntokyo/cmds/releases/tag/v0.93.0) | 2026-12-16 | Failures only you can fix are notified once, again every 12 hours (#801) |
 | [0.92.0](https://github.com/nntokyo/cmds/releases/tag/v0.92.0) | 2026-12-16 | Accounts whose sign-in failed are shown and kept out of automatic switches (#797) |
 | [0.91.0](https://github.com/nntokyo/cmds/releases/tag/v0.91.0) | 2026-12-16 | Only sessions with a sign-in owner record move to the owner's account after a restart (#794) |
 | [0.90.0](https://github.com/nntokyo/cmds/releases/tag/v0.90.0) | 2026-12-16 | Restored Claude Code sessions resume under their owner's account; an expired sign-in fails a schedule run (#790) |
