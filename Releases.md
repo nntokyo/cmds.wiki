@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.87.0](https://github.com/nntokyo/cmds/releases/tag/v0.87.0) | 2026-12-16 | Folder trust question answered after an account switch when trusted under another account (#775); continue a session from Recent Sessions in its remembered folder (#777) |
 | [0.86.0](https://github.com/nntokyo/cmds/releases/tag/v0.86.0) | 2026-12-15 | Schedules whose pane has been gone for a day are turned off and kept (#770); the list says why and since when (#772) |
 | [0.85.0](https://github.com/nntokyo/cmds/releases/tag/v0.85.0) | 2026-12-15 | Menu bar and assistant replies pasted whole (#765); phone multi-line messages pasted as one piece (#767) |
 | [0.84.0](https://github.com/nntokyo/cmds/releases/tag/v0.84.0) | 2026-12-15 | Multi-line instructions to agents pasted whole (#762); terminal_send enter without text (#760) |

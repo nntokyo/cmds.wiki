@@ -20,6 +20,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - 0.85.0 (2026-12-15): multi-line replies from the menu bar, assistant and phone in one piece (#765, #767)
 - 0.86.0 (2026-12-15): schedules with a pane gone for a day are turned off, with a note (#770, #772)
+- 0.87.0 (2026-12-16): account switches pass the folder trust question; continue sessions from Recent Sessions (#775, #777)
 - 0.84.0 (2026-12-15): multi-line agent instructions in one piece (#762), terminal_send enter only (#760)
 - 0.83.0 (2026-12-15): end date in the editor (#753), rendering during long agent calls (#755), closed-pane hints (#757)
 - 0.82.0 (2026-12-15): schedule end dates (#750), clearer agent tool errors (#748)
