@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.90.0](https://github.com/nntokyo/cmds/releases/tag/v0.90.0) | 2026-12-16 | Restored Claude Code sessions resume under their owner's account; an expired sign-in fails a schedule run (#790) |
 | [0.89.0](https://github.com/nntokyo/cmds/releases/tag/v0.89.0) | 2026-12-16 | A run fails at once at the other-account session question (#787); the limit error says a schedule can be added off (#785) |
 | [0.88.0](https://github.com/nntokyo/cmds/releases/tag/v0.88.0) | 2026-12-16 | Schedules finished 30 days ago move to Recently Deleted (#780); a proposal at the limit of schedules on reaches you and is saved off (#782) |
 | [0.87.0](https://github.com/nntokyo/cmds/releases/tag/v0.87.0) | 2026-12-16 | Folder trust question answered after an account switch when trusted under another account (#775); continue a session from Recent Sessions in its remembered folder (#777) |
