@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.85.0](https://github.com/nntokyo/cmds/releases/tag/v0.85.0) | 2026-12-15 | Menu bar and assistant replies pasted whole (#765); phone multi-line messages pasted as one piece (#767) |
 | [0.84.0](https://github.com/nntokyo/cmds/releases/tag/v0.84.0) | 2026-12-15 | Multi-line instructions to agents pasted whole (#762); terminal_send enter without text (#760) |
 | [0.83.0](https://github.com/nntokyo/cmds/releases/tag/v0.83.0) | 2026-12-15 | End date in the Schedules editor (#753); agent pages keep rendering during long calls (#755); closed-pane hints for agents (#757) |
 | [0.82.0](https://github.com/nntokyo/cmds/releases/tag/v0.82.0) | 2026-12-15 | Schedule end dates (`--until`, #750); browser_eval reports navigation cut-offs, terminal_send empty-text hint (#748) |
