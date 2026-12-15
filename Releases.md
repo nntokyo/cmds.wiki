@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.91.0](https://github.com/nntokyo/cmds/releases/tag/v0.91.0) | 2026-12-16 | Only sessions with a sign-in owner record move to the owner's account after a restart (#794) |
 | [0.90.0](https://github.com/nntokyo/cmds/releases/tag/v0.90.0) | 2026-12-16 | Restored Claude Code sessions resume under their owner's account; an expired sign-in fails a schedule run (#790) |
 | [0.89.0](https://github.com/nntokyo/cmds/releases/tag/v0.89.0) | 2026-12-16 | A run fails at once at the other-account session question (#787); the limit error says a schedule can be added off (#785) |
 | [0.88.0](https://github.com/nntokyo/cmds/releases/tag/v0.88.0) | 2026-12-16 | Schedules finished 30 days ago move to Recently Deleted (#780); a proposal at the limit of schedules on reaches you and is saved off (#782) |
