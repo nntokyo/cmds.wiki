@@ -18,6 +18,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.83.0 (2026-12-15): end date in the editor (#753), rendering during long agent calls (#755), closed-pane hints (#757)
 - 0.82.0 (2026-12-15): schedule end dates (#750), clearer agent tool errors (#748)
 - 0.81.0 (2026-12-15): browser navigate waits for the page (#743), large snapshots reach agents (#745)
 - 0.80.0 (2026-12-15): busy-agent prompts kept for their pane (#738), schedule limit counts only those on (#740), ambiguous workspace-title targets reported (#736)
