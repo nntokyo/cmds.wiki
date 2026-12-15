@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.88.0](https://github.com/nntokyo/cmds/releases/tag/v0.88.0) | 2026-12-16 | Schedules finished 30 days ago move to Recently Deleted (#780); a proposal at the limit of schedules on reaches you and is saved off (#782) |
 | [0.87.0](https://github.com/nntokyo/cmds/releases/tag/v0.87.0) | 2026-12-16 | Folder trust question answered after an account switch when trusted under another account (#775); continue a session from Recent Sessions in its remembered folder (#777) |
 | [0.86.0](https://github.com/nntokyo/cmds/releases/tag/v0.86.0) | 2026-12-15 | Schedules whose pane has been gone for a day are turned off and kept (#770); the list says why and since when (#772) |
 | [0.85.0](https://github.com/nntokyo/cmds/releases/tag/v0.85.0) | 2026-12-15 | Menu bar and assistant replies pasted whole (#765); phone multi-line messages pasted as one piece (#767) |
