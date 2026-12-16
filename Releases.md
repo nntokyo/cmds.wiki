@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.111.0](https://github.com/nntokyo/cmds/releases/tag/v0.111.0) | 2026-12-16 | Account switches stay *resuming* until the session is back (saved across restarts); both account-question wordings left to the person; conversations followed into Claude Code's copies (#858) |
 | [0.110.0](https://github.com/nntokyo/cmds/releases/tag/v0.110.0) | 2026-12-16 | `cmds accounts check-config`: Claude accounts' instructions compared read only; the switch notice names items that differ (#858) |
 | [0.109.0](https://github.com/nntokyo/cmds/releases/tag/v0.109.0) | 2026-12-16 | iOS Simulator and Android Emulator from cmds: list, boot, screen in a pane, install, launch, screenshots, logs, MCP tools (#861); context use marked on the team board and told once per crossing (#865) |
 | [0.108.0](https://github.com/nntokyo/cmds/releases/tag/v0.108.0) | 2026-12-16 | Account switches, first part: continue runs stay in their pane, input box read before Return, no sends into permission prompts, reconnect backoff (#858) |

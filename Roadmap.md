@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.111.0 (2026-12-16): resuming phase, lineage and both account-question wordings (#858 second release); next: opt-in automatic compaction (#865 part 2), #858 third release, ER diagrams (#854)
 - 0.110.0 (2026-12-16): read-only configuration check across Claude accounts (#858); next: the resuming phase and lineage (#858), opt-in automatic compaction (#865 part 2), ER diagrams (#854)
 - 0.109.0 (2026-12-16): simulators and emulators, first scope (#861); context use on the team board (#865, part 1); next: opt-in automatic compaction (#865 part 2), the configuration check (#858), ER diagrams (#854)
 - 0.108.0 (2026-12-16): account switches, first part (#858); next: device simulators (#861), the configuration check and resuming phase (#858), ER diagrams (#854)
