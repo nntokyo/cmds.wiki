@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.109.0](https://github.com/nntokyo/cmds/releases/tag/v0.109.0) | 2026-12-16 | iOS Simulator and Android Emulator from cmds: list, boot, screen in a pane, install, launch, screenshots, logs, MCP tools (#861); context use marked on the team board and told once per crossing (#865) |
 | [0.108.0](https://github.com/nntokyo/cmds/releases/tag/v0.108.0) | 2026-12-16 | Account switches, first part: continue runs stay in their pane, input box read before Return, no sends into permission prompts, reconnect backoff (#858) |
 | [0.107.0](https://github.com/nntokyo/cmds/releases/tag/v0.107.0) | 2026-12-16 | Mermaid roadmaps and mind maps drawn in the Markdown preview (#853) |
 | [0.106.0](https://github.com/nntokyo/cmds/releases/tag/v0.106.0) | 2026-12-16 | Stall notice tells about agents stopped on an error (#849) |
