@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.116.0](https://github.com/nntokyo/cmds/releases/tag/v0.116.0) | 2026-12-17 | Schedules never type into a limited pane (kept in its queue or waiting for the switch, #891); team order checks wait out the switch after a limit and say so (#892); one stall-notice line for panes at the account question (#893) (#858) |
 | [0.115.0](https://github.com/nntokyo/cmds/releases/tag/v0.115.0) | 2026-12-17 | Every pane on a limited account moves with an automatic switch, with one summary notification; queued work waits while a pane's account is limited (#888); the team board shows `switching→NAME` during a switch (#889) (#858) |
 | [0.114.0](https://github.com/nntokyo/cmds/releases/tag/v0.114.0) | 2026-12-17 | Interactive ER diagrams: zoom/fit/pan, click a table to focus it, drag to arrange (kept outside the Markdown), edit tables and relationships in a sheet that rewrites only the changed lines (#878); account switches wait up to 30 min for background commands, with Switch Now (#858) |
 | [0.113.0](https://github.com/nntokyo/cmds/releases/tag/v0.113.0) | 2026-12-17 | Mermaid ER diagrams (`erDiagram`) in the Markdown preview: entities and attributes, crow's-foot relationships, top to bottom or LR, text version; blocks GitHub would read otherwise stay code with a note (#854) |
