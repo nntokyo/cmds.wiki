@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.101.0](https://github.com/nntokyo/cmds/releases/tag/v0.101.0) | 2026-12-16 | cmds read takes --lines, as the MCP tool does (#827) |
 | [0.100.0](https://github.com/nntokyo/cmds/releases/tag/v0.100.0) | 2026-12-16 | Queue says why an instruction is held: input asked, a choice, or no input box (#824) |
 | [0.99.0](https://github.com/nntokyo/cmds/releases/tag/v0.99.0) | 2026-12-16 | Unknown CLI options suggest the closest one (#821) |
 | [0.98.0](https://github.com/nntokyo/cmds/releases/tag/v0.98.0) | 2026-12-16 | A past numbered prompt on screen no longer blocks typing (#818) |
