@@ -33,6 +33,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.97.0 (2026-12-16): schedule add hint for stray words (#813)
 - 0.98.0 (2026-12-16): past numbered prompt above the input box is no question (#818)
 - 0.99.0 (2026-12-16): unknown-option hints in the CLI (#821)
+- 0.100.0 (2026-12-16): queue hold reasons split (#824)
 - 0.84.0 (2026-12-15): multi-line agent instructions in one piece (#762), terminal_send enter only (#760)
 - 0.83.0 (2026-12-15): end date in the editor (#753), rendering during long agent calls (#755), closed-pane hints (#757)
 - 0.82.0 (2026-12-15): schedule end dates (#750), clearer agent tool errors (#748)
