@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.117.0 (2026-12-17): Share Configuration stage 1 and its Settings sheet (#858); long slash commands refused by the queue (#895); next: settings.json keys picked one by one (#858), #838 phases 3-4, `cmds er` (#855)
 - 0.116.0 (2026-12-17): #858 section 7-8 done (schedules into limited panes, order checks after a limit, account-question summary); next: Share Configuration (#858), #838 phases 3-4, `cmds er` (#855)
 - 0.115.0 (2026-12-17): every pane of a limited account moves together, queued work held (#858 part 2), team board `switching` state (#858 part 3); refactoring #879 done; next: #858 remaining (schedule runs into a limited pane, stoppedAtLimit, Share Configuration), `cmds er` (#855)
 - 0.114.0 (2026-12-17): interactive ER diagrams (#878), account switch waits for background commands (#858 third, part 1); next: refactoring (#879), #858 remaining parts, `cmds er` (#855)
