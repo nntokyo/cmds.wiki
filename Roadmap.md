@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.108.0 (2026-12-16): account switches, first part (#858); next: device simulators (#861), the configuration check and resuming phase (#858), ER diagrams (#854)
 - 0.84.0 (2026-12-15): multi-line agent instructions in one piece (#762), terminal_send enter only (#760)
 - 0.83.0 (2026-12-15): end date in the editor (#753), rendering during long agent calls (#755), closed-pane hints (#757)
 - 0.82.0 (2026-12-15): schedule end dates (#750), clearer agent tool errors (#748)
