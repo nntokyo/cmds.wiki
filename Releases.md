@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.99.0](https://github.com/nntokyo/cmds/releases/tag/v0.99.0) | 2026-12-16 | Unknown CLI options suggest the closest one (#821) |
 | [0.98.0](https://github.com/nntokyo/cmds/releases/tag/v0.98.0) | 2026-12-16 | A past numbered prompt on screen no longer blocks typing (#818) |
 | [0.97.0](https://github.com/nntokyo/cmds/releases/tag/v0.97.0) | 2026-12-16 | schedule add says where stray words belong (#813) |
 | [0.96.0](https://github.com/nntokyo/cmds/releases/tag/v0.96.0) | 2026-12-16 | A pane id given for a workspace says whose pane it is (#810) |
