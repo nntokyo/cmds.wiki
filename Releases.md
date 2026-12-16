@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.95.0](https://github.com/nntokyo/cmds/releases/tag/v0.95.0) | 2026-12-16 | Doctor counts only schedules that are on or turned off by cmds (#807) |
 | [0.94.0](https://github.com/nntokyo/cmds/releases/tag/v0.94.0) | 2026-12-16 | Schedules waiting on you show it in the list and doctor (#804) |
 | [0.93.0](https://github.com/nntokyo/cmds/releases/tag/v0.93.0) | 2026-12-16 | Failures only you can fix are notified once, again every 12 hours (#801) |
 | [0.92.0](https://github.com/nntokyo/cmds/releases/tag/v0.92.0) | 2026-12-16 | Accounts whose sign-in failed are shown and kept out of automatic switches (#797) |
