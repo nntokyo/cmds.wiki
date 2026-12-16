@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.106.0](https://github.com/nntokyo/cmds/releases/tag/v0.106.0) | 2026-12-16 | Stall notice tells about agents stopped on an error (#849) |
 | [0.105.0](https://github.com/nntokyo/cmds/releases/tag/v0.105.0) | 2026-12-16 | cmds team send / team orders: instructions with a record and a check time (#846) |
 | [0.104.0](https://github.com/nntokyo/cmds/releases/tag/v0.104.0) | 2026-12-16 | Team board: cmds team and team_status for any agent or terminal (#839, #841); wait on a pane whose shell ended (#835) |
 | [0.103.0](https://github.com/nntokyo/cmds/releases/tag/v0.103.0) | 2026-12-16 | cmds wait --lines prints the last lines, as terminal_wait does (#833) |
