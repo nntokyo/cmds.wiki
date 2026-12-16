@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.118.0](https://github.com/nntokyo/cmds/releases/tag/v0.118.0) | 2026-12-17 | Copy Settings: `cmds accounts copy-settings` and Settings › Claude Accounts › Copy Settings… copy settings.json keys one by one, none ticked at first, sensitive keys marked, target saved first (#900, #901; #858 done) |
 | [0.117.0](https://github.com/nntokyo/cmds/releases/tag/v0.117.0) | 2026-12-17 | Share Configuration: `cmds accounts share-config` and Settings › Claude Accounts › Share Configuration… link agents/skills/commands/output-styles to a home account's and import its CLAUDE.md, never deleting (#897, #898 of #858); the queue refuses long slash commands that would arrive as pasted text (#895) |
 | [0.116.0](https://github.com/nntokyo/cmds/releases/tag/v0.116.0) | 2026-12-17 | Schedules never type into a limited pane (kept in its queue or waiting for the switch, #891); team order checks wait out the switch after a limit and say so (#892); one stall-notice line for panes at the account question (#893) (#858) |
 | [0.115.0](https://github.com/nntokyo/cmds/releases/tag/v0.115.0) | 2026-12-17 | Every pane on a limited account moves with an automatic switch, with one summary notification; queued work waits while a pane's account is limited (#888); the team board shows `switching→NAME` during a switch (#889) (#858) |
