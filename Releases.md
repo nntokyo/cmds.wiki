@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.97.0](https://github.com/nntokyo/cmds/releases/tag/v0.97.0) | 2026-12-16 | schedule add says where stray words belong (#813) |
 | [0.96.0](https://github.com/nntokyo/cmds/releases/tag/v0.96.0) | 2026-12-16 | A pane id given for a workspace says whose pane it is (#810) |
 | [0.95.0](https://github.com/nntokyo/cmds/releases/tag/v0.95.0) | 2026-12-16 | Doctor counts only schedules that are on or turned off by cmds (#807) |
 | [0.94.0](https://github.com/nntokyo/cmds/releases/tag/v0.94.0) | 2026-12-16 | Schedules waiting on you show it in the list and doctor (#804) |
