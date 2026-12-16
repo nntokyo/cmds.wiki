@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.113.0](https://github.com/nntokyo/cmds/releases/tag/v0.113.0) | 2026-12-17 | Mermaid ER diagrams (`erDiagram`) in the Markdown preview: entities and attributes, crow's-foot relationships, top to bottom or LR, text version; blocks GitHub would read otherwise stay code with a note (#854) |
 | [0.112.0](https://github.com/nntokyo/cmds/releases/tag/v0.112.0) | 2026-12-16 | Opt-in automatic compaction: agents over the context threshold get /compact through the queue when idle and untouched, at most once in 2 hours; only figures from the pane itself count; the stall pane is told to restate the task (#865) |
 | [0.111.0](https://github.com/nntokyo/cmds/releases/tag/v0.111.0) | 2026-12-16 | Account switches stay *resuming* until the session is back (saved across restarts); both account-question wordings left to the person; conversations followed into Claude Code's copies (#858) |
 | [0.110.0](https://github.com/nntokyo/cmds/releases/tag/v0.110.0) | 2026-12-16 | `cmds accounts check-config`: Claude accounts' instructions compared read only; the switch notice names items that differ (#858) |
