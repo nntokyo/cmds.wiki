@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.124.0 (2026-12-17): #919 third release: image zoom in previews, VoiceOver for pane tabs, keyboard split resize, settings.json errors in the person's language; next for #919: device live view resume, agent-click dialogs and downloads, CLI permission errors
 - 0.123.0 (2026-12-17): #919 second release: Codex limit hold, resume launch flags, Codex turn errors, closed-pane queue cleanup; next for #919: image zoom in previews, VoiceOver for pane tabs, keyboard split resize
 - 0.122.0 (2026-12-17): #919 overlooked cases and design, first release: close/quit confirmation, queue refuses unreadable agents, person-typing hold, preview encodings, design polish; next for #919: Codex limits in the queue/board, turn errors for Codex and agy, resume flags, image zoom, VoiceOver for pane tabs
 - 0.121.0 (2026-12-17): Android input from agents (`device ui/tap/swipe/type/key`) and the `device-check` skill (#861 release 2); AVD API level fix (#914); next for #861: taps from the device pane, devices on the team board
