@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.134.0](https://github.com/nntokyo/cmds/releases/tag/v0.134.0) | 2026-12-18 | `cmds read --lines` and `terminal_read` say when a pane has no rows above its screen (full-screen programs keep no scrollback) (#969) |
 | [0.133.0](https://github.com/nntokyo/cmds/releases/tag/v0.133.0) | 2026-12-18 | Security: `cmds send` checks the calling process before typing over another pane's permission prompt or question; live rows instead of a scrolled-back view (#965) |
 | [0.132.0](https://github.com/nntokyo/cmds/releases/tag/v0.132.0) | 2026-12-18 | `cmds team answer`: a managing agent answers Claude Code questions in other panes, off by default (#838); options of Claude Code questions picked with the cursor from the menu bar, chat and assistant (#962); board shows `asks/question` |
 | [0.131.0](https://github.com/nntokyo/cmds/releases/tag/v0.131.0) | 2026-12-18 | Android emulator live view takes taps and swipes, Flutter Hot Reload/Restart from a device view (#861); team map order nodes open their record (#852); SSH panes say when the host stops answering, with Reconnect (#919) |
