@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.120.0](https://github.com/nntokyo/cmds/releases/tag/v0.120.0) | 2026-12-17 | `cmds roadmap` (gantt from GitHub issues and Project dates) and `cmds team map` (team board as a mind map) (#910 of #852); `cmds device record` (#911) and an Android launch fix (#912) of #861; emulators no longer save Quick Boot state |
 | [0.119.0](https://github.com/nntokyo/cmds/releases/tag/v0.119.0) | 2026-12-17 | `cmds er`: ER diagrams (Mermaid `erDiagram`) from SQLite files, SQL dumps, migrations folders, stdin, Prisma schemas and Rails `schema.rb`, read only and never run (#906, #907, #908; #855 done); opt-in Carry on after API and network errors (#905 of #904); the orchestrate skill (#903 of #838) |
 | [0.118.0](https://github.com/nntokyo/cmds/releases/tag/v0.118.0) | 2026-12-17 | Copy Settings: `cmds accounts copy-settings` and Settings › Claude Accounts › Copy Settings… copy settings.json keys one by one, none ticked at first, sensitive keys marked, target saved first (#900, #901; #858 done) |
 | [0.117.0](https://github.com/nntokyo/cmds/releases/tag/v0.117.0) | 2026-12-17 | Share Configuration: `cmds accounts share-config` and Settings › Claude Accounts › Share Configuration… link agents/skills/commands/output-styles to a home account's and import its CLAUDE.md, never deleting (#897, #898 of #858); the queue refuses long slash commands that would arrive as pasted text (#895) |
