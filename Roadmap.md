@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.126.0 (2026-12-17): #841 shell commands in the pane queue (libghostty patch 0003 prompt state); #942 panes kept when their shell is cut off under an agent (from a lost-workspaces incident); next: #838 stages 3–4, #861, #855
 - 0.125.0 (2026-12-17): #919 fourth release: device live view resume, CLI connect errors, page dialogs and downloads for agents, own status-line explanation, stall notice without its pane; #919 left: SSH keepalive (on hold); next: #841 prompt state from libghostty for queued shell commands
 - 0.124.0 (2026-12-17): #919 third release: image zoom in previews, VoiceOver for pane tabs, keyboard split resize, settings.json errors in the person's language; next for #919: device live view resume, agent-click dialogs and downloads, CLI permission errors
 - 0.123.0 (2026-12-17): #919 second release: Codex limit hold, resume launch flags, Codex turn errors, closed-pane queue cleanup; next for #919: image zoom in previews, VoiceOver for pane tabs, keyboard split resize
