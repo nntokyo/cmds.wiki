@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.131.0](https://github.com/nntokyo/cmds/releases/tag/v0.131.0) | 2026-12-18 | Android emulator live view takes taps and swipes, Flutter Hot Reload/Restart from a device view (#861); team map order nodes open their record (#852); SSH panes say when the host stops answering, with Reconnect (#919) |
 | [0.130.0](https://github.com/nntokyo/cmds/releases/tag/v0.130.0) | 2026-12-17 | Map labels naming a pane by tag ask before sending their text to that agent (#852 phase 4); preview link targets with control characters dropped (security) |
 | [0.129.0](https://github.com/nntokyo/cmds/releases/tag/v0.129.0) | 2026-12-17 | Buttons for the focused pane in the title bar: pane-opening commands always, the pane kind's commands in fixed places (menu commands without a shortcut included), occasional ones only when they apply, the rest in a … menu (#953) |
 | [0.128.0](https://github.com/nntokyo/cmds/releases/tag/v0.128.0) | 2026-12-17 | `cmds map add` / `cmds map done` edit a Markdown map in place (#950); `--every SECONDS` keeps `cmds roadmap` / `cmds team map` output current (#951); the team board shows which pane uses which simulator or emulator (#949) |
