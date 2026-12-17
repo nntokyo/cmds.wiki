@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.132.0](https://github.com/nntokyo/cmds/releases/tag/v0.132.0) | 2026-12-18 | `cmds team answer`: a managing agent answers Claude Code questions in other panes, off by default (#838); options of Claude Code questions picked with the cursor from the menu bar, chat and assistant (#962); board shows `asks/question` |
 | [0.131.0](https://github.com/nntokyo/cmds/releases/tag/v0.131.0) | 2026-12-18 | Android emulator live view takes taps and swipes, Flutter Hot Reload/Restart from a device view (#861); team map order nodes open their record (#852); SSH panes say when the host stops answering, with Reconnect (#919) |
 | [0.130.0](https://github.com/nntokyo/cmds/releases/tag/v0.130.0) | 2026-12-17 | Map labels naming a pane by tag ask before sending their text to that agent (#852 phase 4); preview link targets with control characters dropped (security) |
 | [0.129.0](https://github.com/nntokyo/cmds/releases/tag/v0.129.0) | 2026-12-17 | Buttons for the focused pane in the title bar: pane-opening commands always, the pane kind's commands in fixed places (menu commands without a shortcut included), occasional ones only when they apply, the rest in a … menu (#953) |
