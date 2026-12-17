@@ -43,6 +43,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
 - 0.127.0 (2026-12-17): #919 tag handover to resumed panes (#946) and notification permission (#947): every #919 audit item done except SSH keepalive (on hold); next: #861, #838 stages 3–4 (blocked on captured screens)
 - 0.128.0 (2026-12-17): #852 phase 3 (map edits #950, `--every` #951) and #861 devices on the team board (#949); next: pane title-bar buttons, #852 phase 4, #861 taps/Flutter reload
+- 0.129.0 (2026-12-17): #953 title-bar buttons for the focused pane (owner request; three reviews); next: #852 phase 4, #861 taps/Flutter reload
 - 0.126.0 (2026-12-17): #841 shell commands in the pane queue (libghostty patch 0003 prompt state); #942 panes kept when their shell is cut off under an agent (from a lost-workspaces incident); next: #838 stages 3–4, #861, #855
 - 0.125.0 (2026-12-17): #919 fourth release: device live view resume, CLI connect errors, page dialogs and downloads for agents, own status-line explanation, stall notice without its pane; #919 left: SSH keepalive (on hold); next: #841 prompt state from libghostty for queued shell commands
 - 0.124.0 (2026-12-17): #919 third release: image zoom in previews, VoiceOver for pane tabs, keyboard split resize, settings.json errors in the person's language; next for #919: device live view resume, agent-click dialogs and downloads, CLI permission errors

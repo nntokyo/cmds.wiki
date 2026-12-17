@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.129.0](https://github.com/nntokyo/cmds/releases/tag/v0.129.0) | 2026-12-17 | Buttons for the focused pane in the title bar: pane-opening commands always, the pane kind's commands in fixed places (menu commands without a shortcut included), occasional ones only when they apply, the rest in a … menu (#953) |
 | [0.128.0](https://github.com/nntokyo/cmds/releases/tag/v0.128.0) | 2026-12-17 | `cmds map add` / `cmds map done` edit a Markdown map in place (#950); `--every SECONDS` keeps `cmds roadmap` / `cmds team map` output current (#951); the team board shows which pane uses which simulator or emulator (#949) |
 | [0.127.0](https://github.com/nntokyo/cmds/releases/tag/v0.127.0) | 2026-12-17 | A lost pane's schedule tag follows its agent's conversation to the pane it is resumed in (#946); Settings and `notify_user` say when macOS hides cmds's notifications (#947); the #919 audit is done apart from SSH keepalive (on hold) |
 | [0.126.0](https://github.com/nntokyo/cmds/releases/tag/v0.126.0) | 2026-12-17 | Shell commands in the pane queue (`cmds queue add --shell`, #841), typed only at the empty prompt the pane's own shell reports; a pane whose shell is killed under a running agent stays and resumes instead of closing with its workspace and schedules (#942) |
