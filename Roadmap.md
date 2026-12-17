@@ -47,6 +47,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.130.0 (2026-12-17): #852 phase 4 map actions (confirm sheet, team.send) and a preview link-target hardening; next: team map order links, #861 taps/Flutter reload
 - 0.131.0 (2026-12-18): #861 done (device view taps/swipes, Flutter hot reload), #852 done (team map order links), #919 done (SSH no-answer bar instead of keepalive options); next: #841 other agent CLIs in the queue, #838 answers once real question screens are captured
 - 0.132.0 (2026-12-18): #838 phase 2 `team answer` (opt-in setting, verified caller, label-bound choice), #962 question options picked with the cursor; next: #965 raw-send peer check, #838 survey dismissal once its screen is captured
+- 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.134.0 (2026-12-18): #969 read note when a pane has no scrollback; #838 survey: heading found, dismissal still waits for a captured screen
 - 0.133.0 (2026-12-18): #965 raw-send peer check (security); next: #838 survey dismissal once its screen is captured
 - 0.126.0 (2026-12-17): #841 shell commands in the pane queue (libghostty patch 0003 prompt state); #942 panes kept when their shell is cut off under an agent (from a lost-workspaces incident); next: #838 stages 3–4, #861, #855
