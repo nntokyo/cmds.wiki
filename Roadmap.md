@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.121.0 (2026-12-17): Android input from agents (`device ui/tap/swipe/type/key`) and the `device-check` skill (#861 release 2); AVD API level fix (#914); next for #861: taps from the device pane, devices on the team board
 - 0.120.0 (2026-12-17): `cmds roadmap` and `cmds team map` (#852 phase 2); device screen recording and a live Android check (#861; left: a live .apk install); next: `team answer` and the survey dismissal (#838) wait for captured screens
 - 0.119.0 (2026-12-17): `cmds er` for SQLite, SQL, migrations, Prisma and Rails (#855 done); recovery rule for API/network errors (#904) and the orchestrate skill (#838 phases 3-4 in part); next: roadmap/team map (#852), #838 remaining, #861 emulator, #865 rest
 - 0.118.0 (2026-12-17): settings.json keys copied one by one, CLI and Settings sheet (#858 done); next: #838 phases 3-4, `cmds er` (#855), roadmap/team map (#852)
