@@ -41,6 +41,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.105.0 (2026-12-16): orchestration phase 2 part 1, team send with records and checks (#846 of #838); next: answering question prompts, other agent CLIs and terminals in the queue
 - 0.106.0 (2026-12-16): orchestration phase 4 part 1, error stalls (#849 of #838); next: question answers, other CLIs in the queue, recovery rules
 - 0.107.0 (2026-12-16): diagrams part 1, roadmaps and mind maps in the preview (#853 of #852); next: ER diagrams (#854), account switches (#858)
+- 0.119.0 (2026-12-17): `cmds er` for SQLite, SQL, migrations, Prisma and Rails (#855 done); recovery rule for API/network errors (#904) and the orchestrate skill (#838 phases 3-4 in part); next: roadmap/team map (#852), #838 remaining, #861 emulator, #865 rest
 - 0.118.0 (2026-12-17): settings.json keys copied one by one, CLI and Settings sheet (#858 done); next: #838 phases 3-4, `cmds er` (#855), roadmap/team map (#852)
 - 0.117.0 (2026-12-17): Share Configuration stage 1 and its Settings sheet (#858); long slash commands refused by the queue (#895); next: settings.json keys picked one by one (#858), #838 phases 3-4, `cmds er` (#855)
 - 0.116.0 (2026-12-17): #858 section 7-8 done (schedules into limited panes, order checks after a limit, account-question summary); next: Share Configuration (#858), #838 phases 3-4, `cmds er` (#855)

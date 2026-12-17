@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.119.0](https://github.com/nntokyo/cmds/releases/tag/v0.119.0) | 2026-12-17 | `cmds er`: ER diagrams (Mermaid `erDiagram`) from SQLite files, SQL dumps, migrations folders, stdin, Prisma schemas and Rails `schema.rb`, read only and never run (#906, #907, #908; #855 done); opt-in Carry on after API and network errors (#905 of #904); the orchestrate skill (#903 of #838) |
 | [0.118.0](https://github.com/nntokyo/cmds/releases/tag/v0.118.0) | 2026-12-17 | Copy Settings: `cmds accounts copy-settings` and Settings › Claude Accounts › Copy Settings… copy settings.json keys one by one, none ticked at first, sensitive keys marked, target saved first (#900, #901; #858 done) |
 | [0.117.0](https://github.com/nntokyo/cmds/releases/tag/v0.117.0) | 2026-12-17 | Share Configuration: `cmds accounts share-config` and Settings › Claude Accounts › Share Configuration… link agents/skills/commands/output-styles to a home account's and import its CLAUDE.md, never deleting (#897, #898 of #858); the queue refuses long slash commands that would arrive as pasted text (#895) |
 | [0.116.0](https://github.com/nntokyo/cmds/releases/tag/v0.116.0) | 2026-12-17 | Schedules never type into a limited pane (kept in its queue or waiting for the switch, #891); team order checks wait out the switch after a limit and say so (#892); one stall-notice line for panes at the account question (#893) (#858) |
