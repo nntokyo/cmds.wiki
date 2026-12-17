@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.138.0](https://github.com/nntokyo/cmds/releases/tag/v0.138.0) | 2026-12-18 | Added: queued instructions, team orders, map sends and schedule prompts type into the Antigravity CLI by its screen (#841). |
 | [0.137.0](https://github.com/nntokyo/cmds/releases/tag/v0.137.0) | 2026-12-18 | Fixed: a restart no longer loses agents' one-time jobs and background waits; cmds wakes the session at their time (#980). |
 | [0.136.0](https://github.com/nntokyo/cmds/releases/tag/v0.136.0) | 2026-12-18 | Fixed: no ">200k" beside a context just cleared (#977). Release tooling: update-site.py for the download sections (#975). |
 | [0.135.0](https://github.com/nntokyo/cmds/releases/tag/v0.135.0) | 2026-12-18 | Fixed: the team board counts idle from the agent's last sign of work, not across turns it did not see (#972) |
