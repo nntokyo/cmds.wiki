@@ -49,6 +49,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.132.0 (2026-12-18): #838 phase 2 `team answer` (opt-in setting, verified caller, label-bound choice), #962 question options picked with the cursor; next: #965 raw-send peer check, #838 survey dismissal once its screen is captured
 - 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.136.0 (2026-12-18): #977 ">200k" after /clear; #975 site update script
+- 0.137.0 (2026-12-18): #980 restarts restore one-time jobs and background waits (wake-up schedules)
 - 0.134.0 (2026-12-18): #969 read note when a pane has no scrollback; #838 survey: heading found, dismissal still waits for a captured screen
 - 0.133.0 (2026-12-18): #965 raw-send peer check (security); next: #838 survey dismissal once its screen is captured
 - 0.126.0 (2026-12-17): #841 shell commands in the pane queue (libghostty patch 0003 prompt state); #942 panes kept when their shell is cut off under an agent (from a lost-workspaces incident); next: #838 stages 3–4, #861, #855
