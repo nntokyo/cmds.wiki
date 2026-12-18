@@ -8,7 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
-- Chat view (#1028): view rebuild on a new session (undo, input method, find bar kept); phone items in the next companion build.
+- Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
 - Own terminal engine without GhosttyKit (#1047): design and API inventory (stage 1); core parser and screen model (stage 2) started; scope and pace with the CEO.
 
 
@@ -57,6 +57,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.152.0 (2026-12-19, owner's direct requests): Dashboard #1036 (Window › Dashboard, ⇧⌘0); browser_upload / MCP up to 1 GB #1041 (staging folder, no-follow opens + clones after an agy security review).
 - 0.153.0 (2026-12-19, CEO urgent): #1044 account switch never leaves Claude Code at the other-account question; `accounts switch --cancel`.
 - 0.154.0 (2026-12-19, owner's direct requests): #1045 schedules window (multi-select, search, sort, keys, menu, Duplicate); #1028 unsent chat message recalled with Up.
+- 0.155.0 (2026-12-19): #1028 chat view kept across a session change in the pane.
 - 0.149.0 (2026-12-18): #1028 chat UX batch 1 (Mac draft, Esc, queued messages); phone part waits for the companion build
 - 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed
