@@ -8,9 +8,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
-- Schedules window usability (#1045): list keys and menu, Duplicate, remembered size, clearer Next Run, resizable editor.
-- Chat view (#1028): a message that was not sent comes back with Up; then view rebuild on a new session.
-- Own terminal engine without GhosttyKit (#1047): design and API inventory first; scope and pace with the CEO.
+- Chat view (#1028): view rebuild on a new session (undo, input method, find bar kept); phone items in the next companion build.
+- Own terminal engine without GhosttyKit (#1047): design and API inventory (stage 1); core parser and screen model (stage 2) started; scope and pace with the CEO.
 
 
 ## Under consideration
@@ -56,6 +55,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.150.0 (2026-12-18): #1028 chat batch 2 (Stop, cannot-pick note). Phone chat fixes (#1029, #1035) wait for the next companion build. Dashboard #1036 on hold until after 12/21.
 - 0.151.0 (2026-12-19): #1028 items 5, 6 (Mac keyboard answers, VoiceOver) and 9 (phone reply blocks, next companion build). Rest of #1028 and dashboard #1036 paused until the usage reset (2026-12-21 05:00).
 - 0.152.0 (2026-12-19, owner's direct requests): Dashboard #1036 (Window › Dashboard, ⇧⌘0); browser_upload / MCP up to 1 GB #1041 (staging folder, no-follow opens + clones after an agy security review).
+- 0.153.0 (2026-12-19, CEO urgent): #1044 account switch never leaves Claude Code at the other-account question; `accounts switch --cancel`.
+- 0.154.0 (2026-12-19, owner's direct requests): #1045 schedules window (multi-select, search, sort, keys, menu, Duplicate); #1028 unsent chat message recalled with Up.
 - 0.149.0 (2026-12-18): #1028 chat UX batch 1 (Mac draft, Esc, queued messages); phone part waits for the companion build
 - 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed

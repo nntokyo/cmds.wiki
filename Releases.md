@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.154.0](https://github.com/nntokyo/cmds/releases/tag/v0.154.0) | 2026-12-19 | Added: schedules window multi-select, search, sort, list keys and menu, Duplicate (#1045). Fixed: a chat-view message that was not sent comes back with Up (#1028). |
 | [0.153.0](https://github.com/nntokyo/cmds/releases/tag/v0.153.0) | 2026-12-19 | Fixed: an unattended account switch no longer leaves Claude Code stopped at "This session belongs to another account"; `cmds accounts switch --cancel` (#1044). |
 | [0.152.0](https://github.com/nntokyo/cmds/releases/tag/v0.152.0) | 2026-12-19 | Added: Dashboard window (#1036); browser_upload up to 1 GB through the file dialog (#1041). |
 | [0.151.0](https://github.com/nntokyo/cmds/releases/tag/v0.151.0) | 2026-12-19 | Fixed (#1028): chat view answers a question with its number key; VoiceOver announces questions, not-sent notes and new replies. Phone reply blocks (code, headings) in the next companion build. |
