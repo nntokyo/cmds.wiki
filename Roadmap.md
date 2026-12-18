@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-15.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-19.
 
 ## Next release (merged, not yet released)
 
@@ -8,6 +8,9 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
+- Schedules window usability (#1045): list keys and menu, Duplicate, remembered size, clearer Next Run, resizable editor.
+- Chat view (#1028): a message that was not sent comes back with Up; then view rebuild on a new session.
+- Own terminal engine without GhosttyKit (#1047): design and API inventory first; scope and pace with the CEO.
 
 
 ## Under consideration
