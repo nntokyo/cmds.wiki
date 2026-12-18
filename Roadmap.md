@@ -50,6 +50,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.136.0 (2026-12-18): #977 ">200k" after /clear; #975 site update script
 - iPhone 0.143.0 (uploaded 2026-12-18, submission pending): #593 chat; #999 Show Earlier not stuck after a Mac error; #1007 a second file waits for the one on its way (PreviewFileTests)
+- 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed
 - 0.146.0 (2026-12-18): #1018 command panes seen as their agent; agy question picks (#593 agy check done); #1016
 - 0.145.0 (2026-12-18): #1013 a file request waits for the file on its way
