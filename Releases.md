@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.156.0](https://github.com/nntokyo/cmds/releases/tag/v0.156.0) | 2026-12-19 | Fixed: removing several schedules in the Schedules window names them and needs a click on Remove (Return does not confirm); Edit › Undo puts back exactly what the removal took (#1056). |
 | [0.155.0](https://github.com/nntokyo/cmds/releases/tag/v0.155.0) | 2026-12-19 | Fixed: the chat view stays the same view when another session starts in the pane, keeping the draft, undo, input-method composition and the find bar (#1028). |
 | [0.154.0](https://github.com/nntokyo/cmds/releases/tag/v0.154.0) | 2026-12-19 | Added: schedules window multi-select, search, sort, list keys and menu, Duplicate (#1045). Fixed: a chat-view message that was not sent comes back with Up (#1028). |
 | [0.153.0](https://github.com/nntokyo/cmds/releases/tag/v0.153.0) | 2026-12-19 | Fixed: an unattended account switch no longer leaves Claude Code stopped at "This session belongs to another account"; `cmds accounts switch --cancel` (#1044). |

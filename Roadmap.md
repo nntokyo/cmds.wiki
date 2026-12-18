@@ -58,6 +58,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.153.0 (2026-12-19, CEO urgent): #1044 account switch never leaves Claude Code at the other-account question; `accounts switch --cancel`.
 - 0.154.0 (2026-12-19, owner's direct requests): #1045 schedules window (multi-select, search, sort, keys, menu, Duplicate); #1028 unsent chat message recalled with Up.
 - 0.155.0 (2026-12-19): #1028 chat view kept across a session change in the pane.
+- 0.156.0 (2026-12-19): #1056 removing several schedules needs a click and names them; Edit › Undo puts back what the removal took.
 - 0.149.0 (2026-12-18): #1028 chat UX batch 1 (Mac draft, Esc, queued messages); phone part waits for the companion build
 - 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed
