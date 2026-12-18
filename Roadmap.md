@@ -52,6 +52,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - iPhone 0.143.0 (uploaded 2026-12-18, submission pending): #593 chat; #999 Show Earlier not stuck after a Mac error; #1007 a second file waits for the one on its way (PreviewFileTests)
 - 0.150.0 (2026-12-18): #1028 chat batch 2 (Stop, cannot-pick note). Phone chat fixes (#1029, #1035) wait for the next companion build. Dashboard #1036 on hold until after 12/21.
 - 0.151.0 (2026-12-19): #1028 items 5, 6 (Mac keyboard answers, VoiceOver) and 9 (phone reply blocks, next companion build). Rest of #1028 and dashboard #1036 paused until the usage reset (2026-12-21 05:00).
+- 0.152.0 (2026-12-19, owner's direct requests): Dashboard #1036 (Window › Dashboard, ⇧⌘0); browser_upload / MCP up to 1 GB #1041 (staging folder, no-follow opens + clones after an agy security review).
 - 0.149.0 (2026-12-18): #1028 chat UX batch 1 (Mac draft, Esc, queued messages); phone part waits for the companion build
 - 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed
