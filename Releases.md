@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.151.0](https://github.com/nntokyo/cmds/releases/tag/v0.151.0) | 2026-12-19 | Fixed (#1028): chat view answers a question with its number key; VoiceOver announces questions, not-sent notes and new replies. Phone reply blocks (code, headings) in the next companion build. |
 | [0.150.0](https://github.com/nntokyo/cmds/releases/tag/v0.150.0) | 2026-12-18 | Fixed (#1028): chat view Stop comes back while the agent still works; an answer cmds cannot press says to use the CLI; option tooltips. |
 | [0.149.0](https://github.com/nntokyo/cmds/releases/tag/v0.149.0) | 2026-12-18 | Fixed (#1028): chat view keeps a half-written message across Show CLI; Esc opens no completion list; messages typed while Claude Code works show in the chat. |
 | [0.148.0](https://github.com/nntokyo/cmds/releases/tag/v0.148.0) | 2026-12-18 | Fixed: a daily or weekly schedule keeps its last run in the history even when others run every few minutes (#1024). |
