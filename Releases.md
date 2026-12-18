@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.142.0](https://github.com/nntokyo/cmds/releases/tag/v0.142.0) | 2026-12-18 | Fixed: sync errors name the refused request, so a refused chat request no longer fails a loading file preview on the iPhone (#1001). iPhone: Show Earlier not stuck loading (#999, next companion build); Show Earlier UI test (#997). |
 | [0.141.0](https://github.com/nntokyo/cmds/releases/tag/v0.141.0) | 2026-12-18 | Fixed: team orders sent without CMDS_PANE_ID record the agent pane as sender, so --check reaches it (#993). |
 | [0.140.0](https://github.com/nntokyo/cmds/releases/tag/v0.140.0) | 2026-12-18 | Added: the Mac sends Claude Code and Antigravity panes' chats to the iPhone/iPad companion (#593; the phone side comes with its next App Store version). Fixed: the reply panel fits the screen with many long choices (#990). |
 | [0.139.0](https://github.com/nntokyo/cmds/releases/tag/v0.139.0) | 2026-12-18 | Fixed: long question choices wrap in the menu bar reply panel (#985); device live views named by their device (#987). |

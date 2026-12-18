@@ -49,6 +49,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.132.0 (2026-12-18): #838 phase 2 `team answer` (opt-in setting, verified caller, label-bound choice), #962 question options picked with the cursor; next: #965 raw-send peer check, #838 survey dismissal once its screen is captured
 - 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.136.0 (2026-12-18): #977 ">200k" after /clear; #975 site update script
+- 0.142.0 (2026-12-18): #1001 sync errors name their request; #999 and #997 phone chat Show Earlier
 - 0.141.0 (2026-12-18): #993 team order sender from the calling process (found in the usage review of the 12/16–18 features)
 - 0.140.0 (2026-12-18): #593 iPhone chat view, Mac side (sync feature `chat`); companion upload next, its App Store processing check and submission wait for an App Store Connect sign-in (HUMAN-ONLY); #990 reply panel fit
 - 0.139.0 (2026-12-18): UI check of the 12/16–18 screens: #985 reply-panel choices wrap, #987 device view named by device; next: #593 iPhone chat view (non-Codex remainder)
