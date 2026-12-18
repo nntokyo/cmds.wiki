@@ -50,6 +50,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.136.0 (2026-12-18): #977 ">200k" after /clear; #975 site update script
 - iPhone 0.143.0 (uploaded 2026-12-18, submission pending): #593 chat; #999 Show Earlier not stuck after a Mac error; #1007 a second file waits for the one on its way (PreviewFileTests)
+- 0.150.0 (2026-12-18): #1028 chat batch 2 (Stop, cannot-pick note). Phone chat fixes (#1029, #1035) wait for the next companion build. Dashboard #1036 on hold until after 12/21.
 - 0.149.0 (2026-12-18): #1028 chat UX batch 1 (Mac draft, Esc, queued messages); phone part waits for the companion build
 - 0.148.0 (2026-12-18): #1024 schedule history keeps each schedule's last run
 - 0.147.0 (2026-12-18): #1021 phone pick result says why nothing was pressed
