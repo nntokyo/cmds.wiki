@@ -50,6 +50,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - 0.135.0 (2026-12-18): #972 board idle "for" across unseen turns
 - 0.136.0 (2026-12-18): #977 ">200k" after /clear; #975 site update script
 - iPhone 0.143.0 (uploaded 2026-12-18, submission pending): #593 chat; #999 Show Earlier not stuck after a Mac error; #1007 a second file waits for the one on its way (PreviewFileTests)
+- 0.145.0 (2026-12-18): #1013 a file request waits for the file on its way
 - 0.144.0 (2026-12-18): #1010 closing a pane stops its file on the way to the phone
 - 0.143.0 (2026-12-18): #1004 sync errors name every request
 - 0.142.0 (2026-12-18): #1001 sync errors name their request; #999 and #997 phone chat Show Earlier
