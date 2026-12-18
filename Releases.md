@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.146.0](https://github.com/nntokyo/cmds/releases/tag/v0.146.0) | 2026-12-18 | Fixed: panes started with a command (`cmds new -- agy`) are seen as their agent by the queue; agy's question is picked with ↑/↓ and Return from the phone, chat view or menu bar (#1018); isolated test instances leave no empty settings file (#1016). |
 | [0.145.0](https://github.com/nntokyo/cmds/releases/tag/v0.145.0) | 2026-12-18 | Fixed: a file the iPhone asks for while another is on its way waits for it instead of being refused; late file errors name their request (#1013). |
 | [0.144.0](https://github.com/nntokyo/cmds/releases/tag/v0.144.0) | 2026-12-18 | Fixed: closing a pane on the Mac stops sending its file or page picture to the iPhone; the error names the pane (#1010). |
 | [0.143.0](https://github.com/nntokyo/cmds/releases/tag/v0.143.0) | 2026-12-18 | Fixed: sync errors name every request they answer, so other requests' errors no longer fail a loading file preview on the iPhone (#1004). |
