@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.149.0](https://github.com/nntokyo/cmds/releases/tag/v0.149.0) | 2026-12-18 | Fixed (#1028): chat view keeps a half-written message across Show CLI; Esc opens no completion list; messages typed while Claude Code works show in the chat. |
 | [0.148.0](https://github.com/nntokyo/cmds/releases/tag/v0.148.0) | 2026-12-18 | Fixed: a daily or weekly schedule keeps its last run in the history even when others run every few minutes (#1024). |
 | [0.147.0](https://github.com/nntokyo/cmds/releases/tag/v0.147.0) | 2026-12-18 | Fixed: an iPhone chat answer the Mac could not press says why ("the question changed" / "the agent cannot take that now") instead of showing it as done (#1021). |
 | [0.146.0](https://github.com/nntokyo/cmds/releases/tag/v0.146.0) | 2026-12-18 | Fixed: panes started with a command (`cmds new -- agy`) are seen as their agent by the queue; agy's question is picked with ↑/↓ and Return from the phone, chat view or menu bar (#1018); isolated test instances leave no empty settings file (#1016). |
