@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.159.0 (2026-12-19): terminal link opening security fix (#1110); engine links (#1047)
 - 0.158.0 (2026-12-19): Agent Turns window with cost per turn (#1096, done); engine viewport keys and drag autoscroll (#1047)
 - 0.157.0 (2026-12-19): checkpoints, recent steps, first-run chooser (#1096); devices energy saver (#1097); per-account Claude limits (#1095); engine scrolling (#1047)
 - 0.85.0 (2026-12-15): multi-line replies from the menu bar, assistant and phone in one piece (#765, #767)
