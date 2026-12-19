@@ -8,6 +8,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
+- superbot-inspired features (#1096): limits view, checkpoints, recent steps, first-run chooser shipped in 0.157.0; a log of every agent turn with its cost in review; appearance setting held (the main window is dark only).
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
 - Own terminal engine without GhosttyKit (#1047): design and API inventory (stage 1); core parser and screen model (stage 2) started; scope and pace with the CEO.
 
@@ -20,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.157.0 (2026-12-19): checkpoints, recent steps, first-run chooser (#1096); devices energy saver (#1097); per-account Claude limits (#1095); engine scrolling (#1047)
 - 0.85.0 (2026-12-15): multi-line replies from the menu bar, assistant and phone in one piece (#765, #767)
 - 0.86.0 (2026-12-15): schedules with a pane gone for a day are turned off, with a note (#770, #772)
 - 0.87.0 (2026-12-16): account switches pass the folder trust question; continue sessions from Recent Sessions (#775, #777)
