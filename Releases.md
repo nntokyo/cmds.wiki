@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.160.0](https://github.com/nntokyo/cmds/releases/tag/v0.160.0) | 2026-12-20 | Console sidebar (Overview, Chat, Workspaces, Timeline), Reopen Closed Workspace, Issues pane, local models (Ollama), chat working badge and permission details, Light-mode colour fixes |
 | [0.159.0](https://github.com/nntokyo/cmds/releases/tag/v0.159.0) | 2026-12-19 | Security: Cmd-click on OSC 8 links no longer opens app URL schemes; aliases, shortcuts and disk images only revealed (#1110). cmds engine (in development): link click, right-click selection and hover (#1047). |
 | [0.158.0](https://github.com/nntokyo/cmds/releases/tag/v0.158.0) | 2026-12-19 | Added: Window › Agent Turns, every Claude Code turn with its cost (#1096); cmds engine (in development): viewport keys and drag autoscroll (#1047). |
 | [0.157.0](https://github.com/nntokyo/cmds/releases/tag/v0.157.0) | 2026-12-19 | Added: checkpoints with Pane › Restore Checkpoint…, recent steps in the sidebar and on the iPhone, a first-run chooser (#1096); devices energy saver (#1097); Usage column in Claude Accounts (#1095); scrolling in the cmds terminal engine (#1047). Fixed: Claude limits kept per account (#1095). Security: ⌘-click on a link to a runnable file selects it in Finder (#1089). |
