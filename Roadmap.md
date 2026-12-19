@@ -8,19 +8,20 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## In progress
 
-- superbot-inspired features (#1096): limits view, checkpoints, recent steps, first-run chooser shipped in 0.157.0; a log of every agent turn with its cost in review; appearance setting held (the main window is dark only).
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
 - Own terminal engine without GhosttyKit (#1047): design and API inventory (stage 1); core parser and screen model (stage 2) started; scope and pace with the CEO.
 
 
 ## Under consideration
 
+- Appearance setting (Light/Dark/System) needs a Light pass over the main window first (#1106)
 - Agent panes: switch between the CLI and a chat view (#593): Claude Code (0.70.0), Antigravity and attachments (0.71.0) shipped; agy's numbered questions as buttons (checked, 0.71.1); Codex built but off until checked with the real Codex (its account is at its usage limit until early January)
 - VS Code support (#592): after the Windows version; scope (extension with the agents view, cmds MCP tools, session resume) to be designed then
 - Windows version in Rust; cmds moves to the Rust version later (#560). First version: terminal and agents, a coordinator view and job distribution across PCs, browser and previews. Not urgent (decided 2026-12-11): Mac work first, design in spare time
 
 ## Released recently
 
+- 0.158.0 (2026-12-19): Agent Turns window with cost per turn (#1096, done); engine viewport keys and drag autoscroll (#1047)
 - 0.157.0 (2026-12-19): checkpoints, recent steps, first-run chooser (#1096); devices energy saver (#1097); per-account Claude limits (#1095); engine scrolling (#1047)
 - 0.85.0 (2026-12-15): multi-line replies from the menu bar, assistant and phone in one piece (#765, #767)
 - 0.86.0 (2026-12-15): schedules with a pane gone for a day are turned off, with a note (#770, #772)
