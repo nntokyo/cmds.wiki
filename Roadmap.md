@@ -9,7 +9,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## In progress
 
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
-- Own terminal engine without GhosttyKit (#1047): design and API inventory (stage 1); core parser and screen model (stage 2) started; scope and pace with the CEO.
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4 shipped scrolling, viewport keys, drag autoscroll and links (0.157.0–0.159.0); left: Metal renderer, input view, measurements.
 
 
 ## Under consideration
