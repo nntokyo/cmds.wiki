@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.163.0](https://github.com/nntokyo/cmds/releases/tag/v0.163.0) | 2026-12-20 | Chat view: long tool/command output keeps its start and end (also in Export and on the iPhone), copy button on outputs, typing after selecting conversation text goes to the message box (#1028) |
 | [0.162.0](https://github.com/nntokyo/cmds/releases/tag/v0.162.0) | 2026-12-20 | Fixed: no keychain dialog from NVIDIA key checks, the voice list or launch; cmds Dev and test instances use their own key item (#1135). Console Timeline names a local-model agent by agent and model (#1136). |
 | [0.161.0](https://github.com/nntokyo/cmds/releases/tag/v0.161.0) | 2026-12-20 | Chat with a local model in the console; agents on a local model through `ollama launch` (no cost or account limits, never resumed on an account) |
 | [0.160.0](https://github.com/nntokyo/cmds/releases/tag/v0.160.0) | 2026-12-20 | Console sidebar (Overview, Chat, Workspaces, Timeline), Reopen Closed Workspace, Issues pane, local models (Ollama), chat working badge and permission details, Light-mode colour fixes |

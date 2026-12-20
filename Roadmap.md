@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.163.0 (2026-12-20): chat view (#1028) items 4, 10, 11: typing after selection, long output start+end, output copy button; follow-up edge cases #1143
 - 0.162.0 (2026-12-20): no keychain dialog from NVIDIA key checks; own key item for Dev and test instances (#1135); Timeline lane names for local-model agents (#1136)
 - 0.161.0 (2026-12-20): local models step 3 and 4: console chat with a local model, agents on a local model (#1121)
 - 0.160.0 (2026-12-20): console sidebar with Chat, Workspaces and Timeline (#1118), Reopen Closed Workspace, Issues pane (#1119), local models (#1121), chat view (#1028), Light-mode colours (#1129)
