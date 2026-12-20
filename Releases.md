@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.161.0](https://github.com/nntokyo/cmds/releases/tag/v0.161.0) | 2026-12-20 | Chat with a local model in the console; agents on a local model through `ollama launch` (no cost or account limits, never resumed on an account) |
 | [0.160.0](https://github.com/nntokyo/cmds/releases/tag/v0.160.0) | 2026-12-20 | Console sidebar (Overview, Chat, Workspaces, Timeline), Reopen Closed Workspace, Issues pane, local models (Ollama), chat working badge and permission details, Light-mode colour fixes |
 | [0.159.0](https://github.com/nntokyo/cmds/releases/tag/v0.159.0) | 2026-12-19 | Security: Cmd-click on OSC 8 links no longer opens app URL schemes; aliases, shortcuts and disk images only revealed (#1110). cmds engine (in development): link click, right-click selection and hover (#1047). |
 | [0.158.0](https://github.com/nntokyo/cmds/releases/tag/v0.158.0) | 2026-12-19 | Added: Window › Agent Turns, every Claude Code turn with its cost (#1096); cmds engine (in development): viewport keys and drag autoscroll (#1047). |

@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.161.0 (2026-12-20): local models step 3 and 4: console chat with a local model, agents on a local model (#1121)
 - 0.160.0 (2026-12-20): console sidebar with Chat, Workspaces and Timeline (#1118), Reopen Closed Workspace, Issues pane (#1119), local models (#1121), chat view (#1028), Light-mode colours (#1129)
 - 0.159.0 (2026-12-19): terminal link opening security fix (#1110); engine links (#1047)
 - 0.158.0 (2026-12-19): Agent Turns window with cost per turn (#1096, done); engine viewport keys and drag autoscroll (#1047)
