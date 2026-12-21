@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.165.0](https://github.com/nntokyo/cmds/releases/tag/v0.165.0) | 2026-12-21 | Chat view: text-size change at the bottom of a long chat draws one page (~2 s instead of ~8 s with 1,000 shown); lighter resize with code blocks (#1028 item 12) |
 | [0.164.0](https://github.com/nntokyo/cmds/releases/tag/v0.164.0) | 2026-12-21 | Chat view: screen commands (`/model`, `/resume` …) show the CLI and the chat comes back; Copy From Here / Copy Conversation in the context menu; Find counts hits behind Show Earlier (#1028); long-output cut edge cases (#1143) |
 | [0.163.0](https://github.com/nntokyo/cmds/releases/tag/v0.163.0) | 2026-12-20 | Chat view: long tool/command output keeps its start and end (also in Export and on the iPhone), copy button on outputs, typing after selecting conversation text goes to the message box (#1028) |
 | [0.162.0](https://github.com/nntokyo/cmds/releases/tag/v0.162.0) | 2026-12-20 | Fixed: no keychain dialog from NVIDIA key checks, the voice list or launch; cmds Dev and test instances use their own key item (#1135). Console Timeline names a local-model agent by agent and model (#1136). |

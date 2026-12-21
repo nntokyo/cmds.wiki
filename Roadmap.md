@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.165.0 (2026-12-21): chat view (#1028) item 12 part 1 (zoom at the bottom, lazy code buttons). Next: bound the drawn messages (switching after a long Show Earlier, ~2.8 s at 1,600), scope decision with the CEO.
 - 0.164.0 (2026-12-21): chat view (#1028) items 5, 6, 9: copy ranges, find behind Show Earlier, screen commands in the CLI; #1143 fixed. Next: item 12 (long-chat resize/zoom/session-switch cost, being measured).
 - 0.163.0 (2026-12-20): chat view (#1028) items 4, 10, 11: typing after selection, long output start+end, output copy button; follow-up edge cases #1143
 - 0.162.0 (2026-12-20): no keychain dialog from NVIDIA key checks; own key item for Dev and test instances (#1135); Timeline lane names for local-model agents (#1136)
