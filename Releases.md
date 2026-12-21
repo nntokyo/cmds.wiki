@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.167.0](https://github.com/nntokyo/cmds/releases/tag/v0.167.0) | 2026-12-21 | Lighter agent status reports: SSH reports read once, local reports decoded directly, account lookups cached — about half the main-thread work per report (#1165, #1155 round 2); isolated test instances no longer save window frames or table columns into the shared settings (#1163) |
 | [0.166.0](https://github.com/nntokyo/cmds/releases/tag/v0.166.0) | 2026-12-21 | Dashboard manages all workspaces (cards by group with agents, actions from cards; console Workspaces tab merged) (#1152); lighter app: times by the minute, menu bar spinner frames, less work while unseen — about 40 % less CPU than 0.165.0 in the same test (#1156–#1158) |
 | [0.165.0](https://github.com/nntokyo/cmds/releases/tag/v0.165.0) | 2026-12-21 | Chat view: text-size change at the bottom of a long chat draws one page (~2 s instead of ~8 s with 1,000 shown); lighter resize with code blocks (#1028 item 12) |
 | [0.164.0](https://github.com/nntokyo/cmds/releases/tag/v0.164.0) | 2026-12-21 | Chat view: screen commands (`/model`, `/resume` …) show the CLI and the chat comes back; Copy From Here / Copy Conversation in the context menu; Find counts hits behind Show Earlier (#1028); long-output cut edge cases (#1143) |

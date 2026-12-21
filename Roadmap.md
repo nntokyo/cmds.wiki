@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-20.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-21.
 
 ## Next release (merged, not yet released)
 
@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.167.0 (2026-12-21): performance #1155 round 2: lighter agent status reports (#1165, done); isolated test instances no longer autosave window frames or table columns (#1163, done). Next: Codex hooks before the first scan (#1162).
 - 0.166.0 (2026-12-21): integrated dashboard (#1152); performance #1155 first round: console/dashboard times by the minute (#1156), menu bar spinner (#1157), less work while unseen (#1158). Next: `agent.claude_status` main-thread cost (#1155), Codex hooks before the first scan (#1162), isolated frame autosave (#1163).
 - 0.165.0 (2026-12-21): chat view (#1028) item 12 part 1 (zoom at the bottom, lazy code buttons). Next: bound the drawn messages (switching after a long Show Earlier, ~2.8 s at 1,600), scope decision with the CEO.
 - 0.164.0 (2026-12-21): chat view (#1028) items 5, 6, 9: copy ranges, find behind Show Earlier, screen commands in the CLI; #1143 fixed. Next: item 12 (long-chat resize/zoom/session-switch cost, being measured).
