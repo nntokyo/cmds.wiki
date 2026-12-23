@@ -6,12 +6,15 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Compact automatically: a note that Claude Code and Codex compact by themselves (#1211, PR #1212)
 - Own terminal engine: the end of a program is not lost when macOS tells it too early (#1213, PR #1215)
+- Own terminal engine: resizes as in libghostty (#1205, PR #1207); fonts for each style and other looks (#1047, PR #1208)
+- Old limit lines on screen are no new limits (#1216); an agent whose shell is cut off again and again is resumed 3 times at most (#1217); an unreadable file in a preview is not loaded every second (PR #1218)
+- Fewer layout warnings from subagent cards and the title bar's buttons (#1219, PR #1220)
 
 ## In progress
 
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
-- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4 shipped scrolling, viewport keys, drag autoscroll and links (0.157.0–0.159.0); left: Metal renderer, input view, measurements. In CI: resizes as in libghostty (#1207), fonts for each style and other looks (#1208).
-- Loops without an end (#1209), second part: old limit lines taken for new limits (#1216), an agent resumed again and again after its shell is cut off (#1217).
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4 shipped scrolling, viewport keys, drag autoscroll and links (0.157.0–0.159.0); left: Metal renderer, input view, measurements.
+- Loops without an end (#1209): every mechanism looked at; 24 hours of watching on an updated Mac left.
 
 
 ## Under consideration
