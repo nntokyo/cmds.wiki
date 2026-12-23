@@ -4,19 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Compact automatically: a note that Claude Code and Codex compact by themselves (#1211, PR #1212)
-- Own terminal engine: the end of a program is not lost when macOS tells it too early (#1213, PR #1215)
-- Own terminal engine: resizes as in libghostty (#1205, PR #1207); fonts for each style and other looks (#1047, PR #1208)
-- Old limit lines on screen are no new limits (#1216); an agent whose shell is cut off again and again is resumed 3 times at most (#1217); an unreadable file in a preview is not loaded every second (PR #1218)
-- Fewer layout warnings from subagent cards and the title bar's buttons (#1219, PR #1220)
-- Menu bar item: with the menu closed the arc moves on once a second (#1221, PR #1222)
-
-In the release after 0.169.1:
-
-- API and MCP results become JSON values directly, not through text (#1223, PR #1224)
-- The queue looks less often at a working agent's pane (#1225, PR #1226); the team board works a pane out again only when something changed (#1227, PR #1228)
-- Waits without an end (#1229, PR #1231; the iPhone app's in PR #1234, next companion build)
-- Limits for windows a page opens by itself (#1230), microphone restarts and S3 listings (#1232, PR #1233)
+- iPhone app: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234), with the next companion build
 
 ## In progress
 
@@ -35,6 +23,7 @@ In the release after 0.169.1:
 
 ## Released recently
 
+- 0.170.0 (2026-12-24; includes 0.169.1, which was not released): performance #1155 (#1221, #1223, #1225, #1227, done); limits and waits without an end (#1209 previews, #1216, #1217, #1229, #1230, #1232, done); own terminal engine in development builds (#1205, #1213, #1208)
 - 0.169.0 (2026-12-23): loops without an end stop, with a design section and a check in every CI run (#1209, more mechanisms to look at); dark theme of a light/dark pair (#1198, done); sidebar tooltips (#1185, done)
 - 0.168.0 (2026-12-22): performance #1155 round 3 (#1170, #1171, #1172, #1173, #1179, done); hidden terminals at their shown size (#1175, #1182, done); early Codex hooks (#1162, done); sidebar width at a covered launch (#1181, done). Next: sidebar agent tooltips made when shown (#1185).
 - 0.167.0 (2026-12-21): performance #1155 round 2: lighter agent status reports (#1165, done); isolated test instances no longer autosave window frames or table columns (#1163, done). Next: Codex hooks before the first scan (#1162).
