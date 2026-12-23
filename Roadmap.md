@@ -10,13 +10,19 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - Old limit lines on screen are no new limits (#1216); an agent whose shell is cut off again and again is resumed 3 times at most (#1217); an unreadable file in a preview is not loaded every second (PR #1218)
 - Fewer layout warnings from subagent cards and the title bar's buttons (#1219, PR #1220)
 - Menu bar item: with the menu closed the arc moves on once a second (#1221, PR #1222)
-- API and MCP results become JSON values directly, not through text (#1223, PR #1224; in the release after 0.169.1)
+
+In the release after 0.169.1:
+
+- API and MCP results become JSON values directly, not through text (#1223, PR #1224)
+- The queue looks less often at a working agent's pane (#1225, PR #1226); the team board works a pane out again only when something changed (#1227, PR #1228)
+- Waits without an end (#1229, PR #1231; the iPhone app's in PR #1234, next companion build)
+- Limits for windows a page opens by itself (#1230), microphone restarts and S3 listings (#1232, PR #1233)
 
 ## In progress
 
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4 shipped scrolling, viewport keys, drag autoscroll and links (0.157.0–0.159.0); left: Metal renderer, input view, measurements.
-- Performance (#1155): the queue looks less often at a working agent's pane (#1225, PR #1226); the team board works a pane out again only when something changed (#1227, PR #1228).
+- Performance (#1155): four causes fixed (see above); the next largest is being measured.
 - Loops without an end (#1209): every mechanism looked at; 24 hours of watching on an updated Mac left.
 
 
