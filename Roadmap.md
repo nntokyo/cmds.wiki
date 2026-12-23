@@ -10,7 +10,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## In progress
 
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
-- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4 shipped scrolling, viewport keys, drag autoscroll and links (0.157.0–0.159.0); left: Metal renderer, input view, measurements.
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4: the engine draws, takes input and is measured against libghostty; ahead or level in speed, CPU, key latency and memory (#1238, #1239), except the time for coloured output (some 0.02 s for 5.5 MB), which is being worked on. Used by development builds only.
 - Performance (#1155): four causes fixed (see above); the next largest is being measured.
 - Loops without an end (#1209): every mechanism looked at; 24 hours of watching on an updated Mac left.
 
