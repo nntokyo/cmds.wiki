@@ -4,6 +4,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
+- Menu bar item: the arc stands still while the menu is closed (#1236, PR #1237)
 - iPhone app: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234), with the next companion build
 
 ## In progress
