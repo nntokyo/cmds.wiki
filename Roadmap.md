@@ -10,7 +10,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## In progress
 
 - Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
-- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4: the engine draws, takes input and is measured against libghostty; ahead or level in speed, CPU, key latency and memory (#1238–#1243), except some 0.01 s for 5.5 MB of coloured or Japanese output; what it still lacked is being filled in: reverse wrap, saved modes, reports, column commands, protected characters and pointer shapes done (#1244–#1250); images (Kitty graphics) are read and decoded (#1251, #1252), placing, drawing and animating them is under review (#1253–#1255). Used by development builds only.
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4: the engine draws, takes input and is measured against libghostty; ahead or level in speed, CPU, key latency and memory (#1238–#1243), except some 0.01 s for 5.5 MB of coloured or Japanese output; what it still lacked is being filled in: reverse wrap, saved modes, reports, column commands, protected characters and pointer shapes done (#1244–#1250); images (Kitty graphics) with animations done (#1251–#1255); the clipboard protocol, libghostty's default keys and the full key input are under review (#1256–#1258). Used by development builds only.
 - Performance (#1155): four causes fixed (see above); the next largest is being measured.
 - Loops without an end (#1209): every mechanism looked at; 24 hours of watching on an updated Mac left.
 
