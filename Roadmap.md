@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.169.0 (2026-12-23): loops without an end stop, with a design section and a check in every CI run (#1209, more mechanisms to look at); dark theme of a light/dark pair (#1198, done); sidebar tooltips (#1185, done)
 - 0.168.0 (2026-12-22): performance #1155 round 3 (#1170, #1171, #1172, #1173, #1179, done); hidden terminals at their shown size (#1175, #1182, done); early Codex hooks (#1162, done); sidebar width at a covered launch (#1181, done). Next: sidebar agent tooltips made when shown (#1185).
 - 0.167.0 (2026-12-21): performance #1155 round 2: lighter agent status reports (#1165, done); isolated test instances no longer autosave window frames or table columns (#1163, done). Next: Codex hooks before the first scan (#1162).
 - 0.166.0 (2026-12-21): integrated dashboard (#1152); performance #1155 first round: console/dashboard times by the minute (#1156), menu bar spinner (#1157), less work while unseen (#1158). Next: `agent.claude_status` main-thread cost (#1155), Codex hooks before the first scan (#1162), isolated frame autosave (#1163).
