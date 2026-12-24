@@ -4,7 +4,6 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Browser: a page an agent works on is drawn again after you showed its workspace and left it (#1270, PR #1271)
 - iPhone app, with the next iPhone version: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234); the declared age range where the system requires it (#1263, PR #1266)
 
 ## In progress
@@ -27,6 +26,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.171.1 (2026-12-24): pages an agent works on keep drawing (#1270, #1273, done)
 - 0.171.0 (2026-12-24): performance #1155 (#1236, #1264, #1267, done); own terminal engine in development builds (#1047: #1238–#1262)
 - 0.170.0 (2026-12-24; includes 0.169.1, which was not released): performance #1155 (#1221, #1223, #1225, #1227, done); limits and waits without an end (#1209 previews, #1216, #1217, #1229, #1230, #1232, done); own terminal engine in development builds (#1205, #1213, #1208)
 - 0.169.0 (2026-12-23): loops without an end stop, with a design section and a check in every CI run (#1209, more mechanisms to look at); dark theme of a light/dark pair (#1198, done); sidebar tooltips (#1185, done)

@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.171.1](https://github.com/nntokyo/cmds/releases/tag/v0.171.1) | 2026-12-24 | A page an agent works on keeps drawing after you show its workspace and leave it (#1270, #1273). |
 | [0.171.0](https://github.com/nntokyo/cmds/releases/tag/v0.171.0) | 2026-12-24 | Less CPU while an instruction or a schedule waits for a question, typed text or a limit: the pane's screen is read every 2 seconds (#1264), and each reading costs less (#1267). The menu bar's arc stands still while its menu is closed (#1236). |
 | [0.170.0](https://github.com/nntokyo/cmds/releases/tag/v0.170.0) | 2026-12-24 | Less CPU: the menu bar arc steps once a second while its menu is closed (#1221), replies are built directly (#1223), the queue and the team board look less often (#1225, #1227). Fixed: an old Claude limit line read as a new one (#1216); more things that could go on without an end (#1217, #1209, #1229, #1230, #1232). Includes what was prepared as 0.169.1, which was not released. |
 | [0.169.0](https://github.com/nntokyo/cmds/releases/tag/v0.169.0) | 2026-12-23 | Fixed: things that could repeat without an end now stop: reload on file changes, the responsive view, automatic compaction, carry-on lines, chat tables, queued lines, restarts, account switches (#1209); a theme for each appearance uses the dark one (#1198). Lighter sidebar tooltips (#1185). |
