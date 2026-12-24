@@ -4,17 +4,19 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
-- Menu bar item: the arc stands still while the menu is closed (#1236, PR #1237)
-- iPhone app: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234), with the next companion build
+- iPhone app, with the next iPhone version: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234); the declared age range where the system requires it (#1263, PR #1266)
 
 ## In progress
 
-- Chat view (#1028): phone items in the next companion build; then a fresh pass over everyday use.
-- Own terminal engine without GhosttyKit (#1047): stages 1–3 done; stage 4: the engine draws, takes input and is measured against libghostty; ahead in key latency and memory, behind by 0.02 to 0.03 s for 5.5 MB of coloured or Japanese output, CPU unresolved (five pairs, #1269), so stage 5 has not started; what it still lacked is being filled in: reverse wrap, saved modes, reports, column commands, protected characters and pointer shapes done (#1244–#1250); images (Kitty graphics) with animations done (#1251–#1255); the clipboard protocol and libghostty's default keys done (#1256, #1257); the full key input, the user's `keybind` lines, clicks in the command line and the mouse and clipboard settings done (#1258–#1260). Used by development builds only. Since then: images, clipboard, keys, key bindings, click, clipboard and font settings (#1246–#1262, done). Next: the causes of the slower coloured and Japanese output and of the CPU, once, then measured again.
-- Performance (#1155): 0.170.0 uses 6.1 % CPU on average in real use (0.169.0: 8.5 %). The largest cause left, reading the screen for waiting instructions and schedules, is fixed in 0.171.0 (#1264, #1267, done). Next: a drawing signal left on by a page that is not shown (#1270, PR #1271 checked for CPU before merging; the page it comes from is being looked for), then a measurement of 0.171.0 in real use.
-- iPhone app: the declared age range where the system requires it (#1263): on master; next, the build for submission.
-- Loops without an end (#1209): every mechanism looked at; 24 hours of watching on an updated Mac left.
+- Browser: a page an agent works on is drawn again after its workspace was shown and left (#1270, PR #1271): last checks before merging.
+- Loops without an end (#1209): every fix is released; the 24 hours of watching on an updated Mac end on 2026-12-25.
 
+## Paused (what is left; no date yet)
+
+- Performance (#1155): 0.170.0 uses 6.1 % CPU on average in real use (0.169.0: 8.5 %). 0.171.0 reads the screen less often and at less cost for waiting instructions and schedules (#1264, #1267). Left: a measurement of 0.171.0 in real use, and why a page that is not shown can keep a drawing signal on.
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 are done; in stage 4 the engine draws, takes input, shows images (Kitty graphics) and reads the user's key bindings, clipboard and font settings (#1244–#1262). Used by development builds only. Measured against libghostty (five pairs, #1269): ahead in key latency and memory, behind by 0.02 to 0.03 s for 5.5 MB of coloured or Japanese output, CPU unresolved. Left: these figures; stage 5 (choosing the engine) has not started.
+- Chat view (#1028): left on the Mac: a bound on the messages drawn in a long chat; on the iPhone: answering a question in your own words, a time limit for a message on its way, VoiceOver labels.
+- iPhone app: the declared age range (#1263): the code is on master and a build for submission exists; left: the question on a real device.
 
 ## Under consideration
 
