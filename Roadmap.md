@@ -5,10 +5,10 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next release (merged, not yet released)
 
 - Questions from a workspace that is not shown are asked in the main window, and the app goes on meanwhile (#1274, PR #1277)
-- iPhone app, with the next iPhone version: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234); the declared age range where the system requires it (#1263, PR #1266)
 
 ## In progress
 
+- iPhone app 0.171.0: submitted, waiting for App Store review (the declared age range where the system requires it, #1263; chat formatting, #1028; slower reconnecting to a Mac that ends each connection, #1229)
 - Loops without an end (#1209): every fix is released; the 24 hours of watching on an updated Mac end on 2026-12-25.
 
 ## Paused (what is left; no date yet)
@@ -16,7 +16,6 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 - Performance (#1155): 0.170.0 uses 6.1 % CPU on average in real use (0.169.0: 8.5 %). 0.171.0 reads the screen less often and at less cost for waiting instructions and schedules (#1264, #1267). Left: a measurement of 0.171.0 in real use, and why a page that is not shown can keep a drawing signal on.
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done; in stage 4 the engine draws, takes input, shows images (Kitty graphics) and reads the user's key bindings, clipboard and font settings (#1244–#1262). Used by development builds only. Measured against libghostty (five pairs, #1269): ahead in key latency and memory, behind by 0.02 to 0.03 s for 5.5 MB of coloured or Japanese output, CPU unresolved. Left: these figures; stage 5 (choosing the engine) has not started.
 - Chat view (#1028): left on the Mac: a bound on the messages drawn in a long chat; on the iPhone: answering a question in your own words, a time limit for a message on its way, VoiceOver labels.
-- iPhone app: the declared age range (#1263): the code is on master and a build for submission exists; left: the question on a real device.
 
 ## Under consideration
 
