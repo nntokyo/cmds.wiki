@@ -4,11 +4,11 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next release (merged, not yet released)
 
+- Browser: a page an agent works on is drawn again after you showed its workspace and left it (#1270, PR #1271)
 - iPhone app, with the next iPhone version: a Mac that ends each connection is asked again more and more slowly (#1229, PR #1234); the declared age range where the system requires it (#1263, PR #1266)
 
 ## In progress
 
-- Browser: a page an agent works on is drawn again after its workspace was shown and left (#1270, PR #1271): last checks before merging.
 - Loops without an end (#1209): every fix is released; the 24 hours of watching on an updated Mac end on 2026-12-25.
 
 ## Paused (what is left; no date yet)
