@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.172.0](https://github.com/nntokyo/cmds/releases/tag/v0.172.0) | 2026-12-25 | The main window can be light or follow the system (#1106); a pane keeps its last output after a font change (#1290); shorter stops in long chats (#1280) |
 | [0.171.2](https://github.com/nntokyo/cmds/releases/tag/v0.171.2) | 2026-12-24 | New terminals keep their command and variables with a light and dark theme pair (#1288); less work while nothing happens (#1155); questions from hidden workspaces and snapshots of several devices no longer block (#1274). |
 | [0.171.1](https://github.com/nntokyo/cmds/releases/tag/v0.171.1) | 2026-12-24 | A page an agent works on keeps drawing after you show its workspace and leave it (#1270, #1273). |
 | [0.171.0](https://github.com/nntokyo/cmds/releases/tag/v0.171.0) | 2026-12-24 | Less CPU while an instruction or a schedule waits for a question, typed text or a limit: the pane's screen is read every 2 seconds (#1264), and each reading costs less (#1267). The menu bar's arc stands still while its menu is closed (#1236). |
