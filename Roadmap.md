@@ -10,10 +10,10 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next
 
-- Chat view (#1028): on the Mac, a bound on the messages drawn in a long chat (#1280, merged); on the iPhone, a time limit for a message on its way (#1281, merged), answering a question in your own words (#1282, being tested), VoiceOver labels (#1283, being tested)
+- Chat view (#1028): on the Mac, a bound on the messages drawn in a long chat (#1280, merged); on the iPhone, a time limit for a message on its way (#1281, merged), answering a question in your own words (#1282, merged), VoiceOver labels (#1283, merged)
 - The main window in Light, or as the system (#1106, merged)
-- Fixes: a font change closes SSH and command panes when their program ends (#1290, merged); the app waits for macOS when it is slow to tell about other programs (#1291)
-- Browser: a pane counts as worked on by an agent for the whole of its call (#1286)
+- Fixes: a font change closes SSH and command panes when their program ends (#1290, merged); the app waits for macOS when it is slow to tell about other programs (#1291, being tested)
+- Browser: a pane counts as worked on by an agent for the whole of its call (#1286, being tested)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
 ## Under consideration
