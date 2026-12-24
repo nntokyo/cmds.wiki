@@ -2,24 +2,27 @@
 
 Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-24.
 
-## Next release (merged, not yet released)
+## Next release (0.171.2)
 
-- Questions from a workspace that is not shown are asked in the main window, and the app goes on meanwhile (#1274, PR #1277)
+- Questions from a workspace that is not shown are asked in the main window, and the app goes on meanwhile (#1274, PR #1277, merged)
+- Less work while nothing happens: listing the workspaces takes about half the processor time (#1155, PR #1284, merged)
+- An agent's snapshot of several devices side by side no longer waits for ever while the window is covered (#1274, PR #1285, in checks)
 
 ## In progress
 
+- Performance (#1155): the aim is 2 % CPU or less on average with no agent at work (0.171.0: 3.2 %)
 - iPhone app 0.171.0: submitted, waiting for App Store review (the declared age range where the system requires it, #1263; chat formatting, #1028; slower reconnecting to a Mac that ends each connection, #1229)
 - Loops without an end (#1209): every fix is released; the 24 hours of watching on an updated Mac end on 2026-12-25.
 
-## Paused (what is left; no date yet)
+## Next
 
-- Performance (#1155): 0.170.0 uses 6.1 % CPU on average in real use (0.169.0: 8.5 %). 0.171.0 reads the screen less often and at less cost for waiting instructions and schedules (#1264, #1267). Left: a measurement of 0.171.0 in real use, and why a page that is not shown can keep a drawing signal on.
-- Own terminal engine without GhosttyKit (#1047): stages 1–3 are done; in stage 4 the engine draws, takes input, shows images (Kitty graphics) and reads the user's key bindings, clipboard and font settings (#1244–#1262). Used by development builds only. Measured against libghostty (five pairs, #1269): ahead in key latency and memory, behind by 0.02 to 0.03 s for 5.5 MB of coloured or Japanese output, CPU unresolved. Left: these figures; stage 5 (choosing the engine) has not started.
-- Chat view (#1028): left on the Mac: a bound on the messages drawn in a long chat; on the iPhone: answering a question in your own words, a time limit for a message on its way, VoiceOver labels.
+- Chat view (#1028): on the Mac, a bound on the messages drawn in a long chat (#1280); on the iPhone, a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
+- The main window in Light, or as the system (#1106)
+- Browser: a pane counts as worked on by an agent for the whole of its call (#1286)
+- Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
 ## Under consideration
 
-- Appearance setting (Light/Dark/System) needs a Light pass over the main window first (#1106)
 - Agent panes: switch between the CLI and a chat view (#593): Claude Code (0.70.0), Antigravity and attachments (0.71.0) shipped; agy's numbered questions as buttons (checked, 0.71.1); Codex built but off until checked with the real Codex (its account is at its usage limit until early January)
 - VS Code support (#592): after the Windows version; scope (extension with the agents view, cmds MCP tools, session resume) to be designed then
 - Windows version in Rust; cmds moves to the Rust version later (#560). First version: terminal and agents, a coordinator view and job distribution across PCs, browser and previews. Not urgent (decided 2026-12-11): Mac work first, design in spare time
