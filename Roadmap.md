@@ -2,12 +2,6 @@
 
 Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-24.
 
-## Next release (0.171.2)
-
-- Questions from a workspace that is not shown are asked in the main window, and the app goes on meanwhile (#1274, PR #1277, merged)
-- Less work while nothing happens: listing the workspaces takes about half the processor time (#1155, PR #1284, merged)
-- An agent's snapshot of several devices side by side no longer waits for ever while the window is covered (#1274, PR #1285, in checks)
-
 ## In progress
 
 - Performance (#1155): the aim is 2 % CPU or less on average with no agent at work (0.171.0: 3.2 %)
@@ -18,6 +12,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Chat view (#1028): on the Mac, a bound on the messages drawn in a long chat (#1280); on the iPhone, a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
 - The main window in Light, or as the system (#1106)
+- Fixes: a font change closes SSH and command panes when their program ends (#1290); the app waits for macOS when it is slow to tell about other programs (#1291)
 - Browser: a pane counts as worked on by an agent for the whole of its call (#1286)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
@@ -29,6 +24,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.171.2 (2026-12-24): new terminals with a light and dark theme pair (#1288, done), listing the workspaces at half the processor time (#1155), questions and snapshots of what is not shown (#1274, done)
 - 0.171.1 (2026-12-24): pages an agent works on keep drawing (#1270, #1273, done)
 - 0.171.0 (2026-12-24): performance #1155 (#1236, #1264, #1267, done); own terminal engine in development builds (#1047: #1238–#1262)
 - 0.170.0 (2026-12-24; includes 0.169.1, which was not released): performance #1155 (#1221, #1223, #1225, #1227, done); limits and waits without an end (#1209 previews, #1216, #1217, #1229, #1230, #1232, done); own terminal engine in development builds (#1205, #1213, #1208)
