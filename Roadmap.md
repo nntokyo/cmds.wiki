@@ -22,6 +22,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.172.2 (2026-12-26): removing a login profile (#1325); short sign-ins over an update (#1314); waiting text says why (#1320)
 - 0.172.1 (2026-12-25): the terminal's files are in the app again (#1315); sending text (#1305); long chats (#1280, #1297); slow answers of macOS (#1291, #1301, #1311, #1312); browser (#1286, #1306); isolated instances (#1298); a new version goes out in groups (#1302)
 - 0.172.0 (2026-12-25): the main window in Light or as the system (#1106, done); panes keep their output after a font change (#1290, done); shorter stops in long chats (#1280, more to come); the Mac's part of #1281 to #1283
 - 0.171.2 (2026-12-24): new terminals with a light and dark theme pair (#1288, done), listing the workspaces at half the processor time (#1155), questions and snapshots of what is not shown (#1274, done)
