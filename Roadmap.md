@@ -6,13 +6,12 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 - Performance (#1155): the aim is 2 % CPU or less on average with no agent at work (0.171.0: 3.2 %)
 - iPhone app 0.171.0: submitted, waiting for App Store review (the declared age range where the system requires it, #1263; chat formatting, #1028; slower reconnecting to a Mac that ends each connection, #1229)
-- Loops without an end (#1209): every fix is released; the 24 hours of watching on an updated Mac end on 2026-12-25.
 
 ## Next
 
-- Long chats (#1280): 0.172.0 stops for a shorter time; the rest (each message laid out by itself, fewer drawn at once) is being tested for the version after it, with a chat that stays at its newest message when its pane is split (#1297)
+- A pane says when text waits because the agent's input box is not found (#1320): written, being tested
+- Browser panes: sign-ins that end when cmds quits for an update (#1314): written, being tested
 - iPhone chat, merged, waiting for the next iPhone version: a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
-- Being tested for the version after 0.172.0: the app waits for macOS when it is slow to tell about other programs (#1291); a browser pane counts as worked on by an agent for the whole of its call (#1286); isolated test instances leave the settings of the cmds in use alone (#1298)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
 ## Under consideration
@@ -23,6 +22,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.172.1 (2026-12-25): the terminal's files are in the app again (#1315); sending text (#1305); long chats (#1280, #1297); slow answers of macOS (#1291, #1301, #1311, #1312); browser (#1286, #1306); isolated instances (#1298); a new version goes out in groups (#1302)
 - 0.172.0 (2026-12-25): the main window in Light or as the system (#1106, done); panes keep their output after a font change (#1290, done); shorter stops in long chats (#1280, more to come); the Mac's part of #1281 to #1283
 - 0.171.2 (2026-12-24): new terminals with a light and dark theme pair (#1288, done), listing the workspaces at half the processor time (#1155), questions and snapshots of what is not shown (#1274, done)
 - 0.171.1 (2026-12-24): pages an agent works on keep drawing (#1270, #1273, done)
