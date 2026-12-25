@@ -9,7 +9,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next
 
-- Browser: note counts as signed in for visitors who are not (#1335)
+- Browser: sign in with a saved password without a person, on sites a person allowed (#1342)
 - iPhone chat, merged, waiting for the next iPhone version: a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
@@ -21,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.173.1 (2026-12-26): a site's short sign-ins are carried over an update together or not at all (#1338, done), note no longer counts as signed in for visitors (#1335, done)
 - 0.173.0 (2026-12-26): temporary browser data, no login profile per check (#1331, done)
 - 0.172.2 (2026-12-26): removing a login profile (#1325); short sign-ins over an update (#1314); waiting text says why (#1320)
 - 0.172.1 (2026-12-25): the terminal's files are in the app again (#1315); sending text (#1305); long chats (#1280, #1297); slow answers of macOS (#1291, #1301, #1311, #1312); browser (#1286, #1306); isolated instances (#1298); a new version goes out in groups (#1302)
