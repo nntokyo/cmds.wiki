@@ -4,6 +4,7 @@ Recent versions at a glance (added features first). Full notes: [CHANGELOG](http
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [0.173.0](https://github.com/nntokyo/cmds/releases/tag/v0.173.0) | 2026-12-26 | Browser panes with temporary data that is gone when the last pane using it closes, and agents add a login profile only on purpose (#1331). Goes out in seven groups, 1 hour apart |
 | [0.172.2](https://github.com/nntokyo/cmds/releases/tag/v0.172.2) | 2026-12-26 | Removing a login profile no longer ends cmds (#1325); short sign-ins are carried over an update of cmds, from the next update on (#1314); a notice when queued or scheduled text waits because the input box is not found (#1320) |
 | [0.172.1](https://github.com/nntokyo/cmds/releases/tag/v0.172.1) | 2026-12-25 | The terminal has its shell integration, terminfo and themes again (#1315); sent text stays out of questions and text being converted (#1305); no long stops in long chats (#1280) or while macOS is slow (#1291, #1301, #1311, #1312). Goes out in seven groups, 4 hours apart (#1302) |
 | [0.172.0](https://github.com/nntokyo/cmds/releases/tag/v0.172.0) | 2026-12-25 | The main window can be light or follow the system (#1106); a pane keeps its last output after a font change (#1290); shorter stops in long chats (#1280) |

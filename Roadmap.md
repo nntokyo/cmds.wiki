@@ -1,6 +1,6 @@
 # Roadmap
 
-Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-25.
+Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last updated: 2026-12-26.
 
 ## In progress
 
@@ -9,8 +9,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next
 
-- A pane says when text waits because the agent's input box is not found (#1320): written, being tested
-- Browser panes: sign-ins that end when cmds quits for an update (#1314): written, being tested
+- Browser: note counts as signed in for visitors who are not (#1335)
 - iPhone chat, merged, waiting for the next iPhone version: a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
@@ -22,6 +21,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.173.0 (2026-12-26): temporary browser data, no login profile per check (#1331, done)
 - 0.172.2 (2026-12-26): removing a login profile (#1325); short sign-ins over an update (#1314); waiting text says why (#1320)
 - 0.172.1 (2026-12-25): the terminal's files are in the app again (#1315); sending text (#1305); long chats (#1280, #1297); slow answers of macOS (#1291, #1301, #1311, #1312); browser (#1286, #1306); isolated instances (#1298); a new version goes out in groups (#1302)
 - 0.172.0 (2026-12-25): the main window in Light or as the system (#1106, done); panes keep their output after a font change (#1290, done); shorter stops in long chats (#1280, more to come); the Mac's part of #1281 to #1283
