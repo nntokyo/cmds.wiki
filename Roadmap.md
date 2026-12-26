@@ -9,6 +9,10 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next
 
+- Feedback from inside cmds as an issue (#1352)
+- Easier daily work, first part: short stalls are recorded (#1353), TypeScript files open as source (#1354), a click goes to the pane that waits (#1355), changes and pull request open from the sidebar (#1356)
+- Second part: agents resume two at a time (#1357), kinds of attention (#1358), paths open at their line (#1359)
+- Later: #1360, #1361, #1362, #1363, #1364, #1365, #1366, #1367, #1368, #1369
 - Browser: an agent's sign-in never confirms something else (#1348) and leaves unclear pages alone (#1350); kept sign-ins that were renewed last 7 more days (#1349)
 - Browser: sign in with a saved password without a person, on sites a person allowed (#1342)
 - Login Profiles: the question before removing says that it cannot be undone (#1344)
