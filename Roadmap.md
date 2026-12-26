@@ -9,6 +9,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Next
 
+- Browser: an agent's sign-in never confirms something else (#1348) and leaves unclear pages alone (#1350); kept sign-ins that were renewed last 7 more days (#1349)
 - Browser: sign in with a saved password without a person, on sites a person allowed (#1342)
 - Login Profiles: the question before removing says that it cannot be undone (#1344)
 - Sessions started in the home folder come back after a restart (#1345)
