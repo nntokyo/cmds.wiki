@@ -10,6 +10,8 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 ## Next
 
 - Browser: sign in with a saved password without a person, on sites a person allowed (#1342)
+- Login Profiles: the question before removing says that it cannot be undone (#1344)
+- Sessions started in the home folder come back after a restart (#1345)
 - iPhone chat, merged, waiting for the next iPhone version: a time limit for a message on its way (#1281), answering a question in your own words (#1282), VoiceOver labels (#1283)
 - Own terminal engine without GhosttyKit (#1047): stages 1–3 are done, stage 4 is in development builds; next, the speed of coloured and Japanese output
 
@@ -21,6 +23,7 @@ Kept in step with the [issues](https://github.com/nntokyo/cmds/issues). Last upd
 
 ## Released recently
 
+- 0.173.2 (2026-12-26): safer sign-ins by agents with a saved password (#1343, done)
 - 0.173.1 (2026-12-26): a site's short sign-ins are carried over an update together or not at all (#1338, done), note no longer counts as signed in for visitors (#1335, done)
 - 0.173.0 (2026-12-26): temporary browser data, no login profile per check (#1331, done)
 - 0.172.2 (2026-12-26): removing a login profile (#1325); short sign-ins over an update (#1314); waiting text says why (#1320)
